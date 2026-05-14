@@ -1,0 +1,106 @@
+[2026-05-09 14:20:32] INFO     cdp_agent – CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-09 14:20:32] INFO     cdp_agent – ======================================================================
+[2026-05-09 14:20:32] INFO     cdp_agent – Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:20:32] INFO     cdp_agent – Running Playwright interceptor …
+[2026-05-09 14:20:42] INFO     cdp_agent – 🌐 Navigating to https://cdp.net/en/data/scores-2024
+[2026-05-09 14:21:18] WARNING  cdp_agent – Scores API not found within 20s for https://cdp.net/en/data/scores-2024
+[2026-05-09 14:21:18] ERROR    cdp_agent – Could not discover API endpoint or download link for year 2024. The page may require authentication or the structure has changed.
+[2026-05-09 14:21:18] INFO     cdp_agent – Processing 0 raw records …
+[2026-05-09 14:21:18] INFO     cdp_agent – ✅ Excel saved: E:\CDP Database\outputs\cdp_2024_master.xlsx
+[2026-05-09 14:21:18] INFO     cdp_agent – Failed records logged: E:\CDP Database\outputs\failed_records.csv
+[2026-05-09 14:21:18] INFO     cdp_agent – Year 2024 complete | clean=0 raw=0 failed=1
+[2026-05-09 14:21:18] INFO     cdp_agent – ======================================================================
+[2026-05-09 14:21:18] INFO     cdp_agent – Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-09 14:21:18] INFO     cdp_agent – Running Playwright interceptor …
+[2026-05-09 14:21:19] INFO     cdp_agent – 🌐 Navigating to https://www.cdp.net/en/data/scores
+[2026-05-09 14:25:24] INFO     cdp_agent – CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-09 14:25:24] INFO     cdp_agent – Progress reset for year 2024
+[2026-05-09 14:25:24] INFO     cdp_agent – ======================================================================
+[2026-05-09 14:25:24] INFO     cdp_agent – Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:25:24] INFO     cdp_agent – Running Playwright interceptor …
+[2026-05-09 14:25:27] INFO     cdp_agent – [INTERCEPT] Navigating to: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:25:55] WARNING  cdp_agent – [INTERCEPT] No scores API detected within 20s for https://cdp.net/en/data/scores-2024
+[2026-05-09 14:25:55] ERROR    cdp_agent – Could not discover API endpoint or download link for year 2024. The page may require authentication or the structure has changed.
+[2026-05-09 14:25:55] INFO     cdp_agent – Processing 0 raw records …
+[2026-05-09 14:25:55] INFO     cdp_agent – ✅ Excel saved: E:\CDP Database\outputs\cdp_2024_master.xlsx
+[2026-05-09 14:25:55] INFO     cdp_agent – Failed records logged: E:\CDP Database\outputs\failed_records.csv
+[2026-05-09 14:25:55] INFO     cdp_agent – Year 2024 complete | clean=0 raw=0 failed=1
+[2026-05-09 14:25:55] INFO     cdp_agent – Progress reset for year 2025
+[2026-05-09 14:25:55] INFO     cdp_agent – ======================================================================
+[2026-05-09 14:25:55] INFO     cdp_agent – Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-09 14:25:55] INFO     cdp_agent – Running Playwright interceptor …
+[2026-05-09 14:25:56] INFO     cdp_agent – [INTERCEPT] Navigating to: https://www.cdp.net/en/data/scores
+[2026-05-09 14:29:33] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-09 14:29:33] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-09 14:29:33] INFO     cdp_agent - ======================================================================
+[2026-05-09 14:29:33] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:29:33] INFO     cdp_agent - Running Playwright interceptor...
+[2026-05-09 14:29:33] INFO     cdp_agent - [INTERCEPT] Navigating to: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:30:01] WARNING  cdp_agent - [INTERCEPT] No scores API detected within 20s for https://cdp.net/en/data/scores-2024
+[2026-05-09 14:30:01] ERROR    cdp_agent - No API endpoint or download link found for year 2024. The page may require authentication or have changed structure.
+[2026-05-09 14:30:01] INFO     cdp_agent - Processing 0 raw records...
+[2026-05-09 14:30:01] INFO     cdp_agent - [EXPORT] Excel saved: E:\CDP Database\outputs\cdp_2024_master.xlsx
+[2026-05-09 14:30:01] INFO     cdp_agent - Failed records logged: E:\CDP Database\outputs\failed_records.csv
+[2026-05-09 14:30:01] INFO     cdp_agent - Year 2024 complete | clean=0 raw=0 failed=1
+[2026-05-09 14:30:01] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-09 14:30:01] INFO     cdp_agent - ======================================================================
+[2026-05-09 14:30:01] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-09 14:30:01] INFO     cdp_agent - Running Playwright interceptor...
+[2026-05-09 14:30:02] INFO     cdp_agent - [INTERCEPT] Navigating to: https://www.cdp.net/en/data/scores
+[2026-05-09 14:31:02] WARNING  cdp_agent - [INTERCEPT] Navigation warning (non-fatal): Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.cdp.net/en/data/scores", waiting until "networkidle"
+
+[2026-05-09 14:31:22] WARNING  cdp_agent - [INTERCEPT] No scores API detected within 20s for https://www.cdp.net/en/data/scores
+[2026-05-09 14:31:22] ERROR    cdp_agent - No API endpoint or download link found for year 2025. The page may require authentication or have changed structure.
+[2026-05-09 14:31:22] INFO     cdp_agent - Processing 0 raw records...
+[2026-05-09 14:31:22] INFO     cdp_agent - [EXPORT] Excel saved: E:\CDP Database\outputs\cdp_2025_master.xlsx
+[2026-05-09 14:31:22] INFO     cdp_agent - Failed records logged: E:\CDP Database\outputs\failed_records.csv
+[2026-05-09 14:31:22] INFO     cdp_agent - Year 2025 complete | clean=0 raw=0 failed=1
+[2026-05-09 14:31:22] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-09 14:40:31] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-09 14:40:31] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-09 14:40:31] INFO     cdp_agent - ======================================================================
+[2026-05-09 14:40:31] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-09 14:40:33] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-09 14:40:34] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-09 14:40:34] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-09 14:40:36] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-09 14:40:37] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-09 14:40:37] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-09 14:40:39] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-09 14:40:39] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-09 14:40:39] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-09 14:40:41] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-09 14:40:41] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-09 14:40:41] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-09 14:40:41] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-09 14:40:41] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-09 14:40:41] INFO     cdp_agent - Removed 383 duplicate rows
+[2026-05-09 14:40:41] INFO     cdp_agent - Clean dataset: 6625 rows
+[2026-05-09 14:40:58] INFO     cdp_agent - [EXPORT] Excel saved: E:\CDP Database\outputs\cdp_2024_master.xlsx
+[2026-05-09 14:40:58] INFO     cdp_agent - [EXPORT] Raw CSV saved: E:\CDP Database\outputs\raw_2024.csv
+[2026-05-09 14:40:58] INFO     cdp_agent - Year 2024 complete | clean=6625 raw=7008 failed=0
+[2026-05-09 14:40:58] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-09 14:40:58] INFO     cdp_agent - ======================================================================
+[2026-05-09 14:40:58] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-09 14:41:00] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-09 14:41:01] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-09 14:41:01] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-09 14:41:03] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-09 14:41:05] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-09 14:41:05] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-09 14:41:07] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-09 14:41:07] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-09 14:41:07] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-09 14:41:09] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-09 14:41:09] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-09 14:41:09] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-09 14:41:09] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-09 14:41:09] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-09 14:41:10] INFO     cdp_agent - Removed 617 duplicate rows
+[2026-05-09 14:41:10] INFO     cdp_agent - Clean dataset: 30978 rows
+[2026-05-09 14:42:26] INFO     cdp_agent - [EXPORT] Excel saved: E:\CDP Database\outputs\cdp_2025_master.xlsx
+[2026-05-09 14:42:26] INFO     cdp_agent - [EXPORT] Raw CSV saved: E:\CDP Database\outputs\raw_2025.csv
+[2026-05-09 14:42:26] INFO     cdp_agent - Year 2025 complete | clean=30978 raw=31595 failed=0
+[2026-05-09 14:42:26] INFO     cdp_agent - All done. Check outputs/ directory for results.
