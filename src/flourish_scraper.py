@@ -108,12 +108,45 @@ def _parse_score(value: str) -> str:
     if not value:
         return ""
     value = str(value).strip()
+
+    # Normalize common filename variants: convert '-minus-' to a double-hyphen
+    # so it becomes 'Climate-B--Icon' which the regex will interpret as 'B-'
+    value = re.sub(r'(?i)-minus-', '--', value)
+    # Collapse long runs of hyphens to at most two so '---' -> '--'
+    value = re.sub(r'-{3,}', '--', value)
+
+    # 1) Flourish SVG filename pattern (preferred)
     m = _SCORE_URL_RE.search(value)
     if m:
         return m.group(1)   # e.g. "A" or "B-"
-    # Plain letter scores (some tables use them directly)
-    if re.fullmatch(r"[A-DF][-]?", value.upper()):
-        return value.upper()
+
+    # Normalize common Unicode hyphen/dash variants to ASCII hyphen
+    norm = value.replace('\u2013', '-').replace('\u2014', '-')
+    norm = norm.replace('\u2212', '-').replace('\u2010', '-')
+
+    # Remove surrounding whitespace and collapse interior spaces
+    compact = re.sub(r"\s+", "", norm)
+
+    # 2) Exact matches like 'A', 'B-', 'C-' (possibly with unicode hyphen)
+    m2 = re.fullmatch(r"([A-F])(-)?", compact, re.IGNORECASE)
+    if m2:
+        letter = m2.group(1).upper()
+        return letter + ("-" if m2.group(2) else "")
+
+    # 3) Looser search: find a letter followed (optionally) by space + hyphen
+    m3 = re.search(r"([A-F])\s*[-\u2010-\u2015\u2212]?", value, re.IGNORECASE)
+    if m3:
+        letter = m3.group(1).upper()
+        # If original text contains a hyphen-like char after the letter, include it
+        post = value[m3.end()-1:m3.end()+1]
+        if re.search(r"[-\u2010-\u2015\u2212]", post):
+            return letter + "-"
+        return letter
+
+    # 4) Fallback: accept plain-letter if it matches allowed set
+    if re.fullmatch(r"[A-DF][-\u2212\u2013\u2014]?$", value.upper()):
+        return value.upper().replace('−', '-').replace('–', '-').replace('—', '-')
+
     return ""
 
 

@@ -104,3 +104,248 @@ Call log:
 [2026-05-09 14:42:26] INFO     cdp_agent - [EXPORT] Raw CSV saved: E:\CDP Database\outputs\raw_2025.csv
 [2026-05-09 14:42:26] INFO     cdp_agent - Year 2025 complete | clean=30978 raw=31595 failed=0
 [2026-05-09 14:42:26] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-14 17:14:11] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-14 17:14:11] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-14 17:14:11] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:14:11] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-14 17:14:13] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-14 17:14:14] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-14 17:14:14] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-14 17:14:16] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-14 17:14:17] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-14 17:14:17] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-14 17:14:19] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-14 17:14:19] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-14 17:14:19] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:14:21] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-14 17:14:21] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-14 17:14:21] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:14:21] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-14 17:14:21] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-14 17:14:22] INFO     cdp_agent - Removed 268 duplicate rows
+[2026-05-14 17:14:22] INFO     cdp_agent - Clean dataset: 6740 rows
+[2026-05-14 17:14:41] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2024_master.xlsx
+[2026-05-14 17:14:41] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2024.csv
+[2026-05-14 17:14:41] INFO     cdp_agent - Year 2024 complete | clean=6740 raw=7008 failed=0
+[2026-05-14 17:14:41] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-14 17:14:41] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:14:41] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-14 17:14:43] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-14 17:14:44] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-14 17:14:44] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-14 17:14:45] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-14 17:14:47] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-14 17:14:48] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-14 17:14:50] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-14 17:14:50] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-14 17:14:50] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:14:52] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-14 17:14:52] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-14 17:14:52] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:14:52] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-14 17:14:52] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-14 17:14:53] INFO     cdp_agent - Removed 237 duplicate rows
+[2026-05-14 17:14:53] WARNING  cdp_agent - Non-standard values in climate_score: ['E']
+[2026-05-14 17:14:53] WARNING  cdp_agent - Non-standard values in water_score: ['E']
+[2026-05-14 17:14:53] WARNING  cdp_agent - Non-standard values in forests_score: ['E']
+[2026-05-14 17:14:53] INFO     cdp_agent - Clean dataset: 31358 rows
+[2026-05-14 17:16:47] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2025_master.xlsx
+[2026-05-14 17:16:48] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2025.csv
+[2026-05-14 17:16:48] INFO     cdp_agent - Year 2025 complete | clean=31358 raw=31595 failed=0
+[2026-05-14 17:16:48] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-14 17:16:51] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-14 17:16:51] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-14 17:16:51] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:16:51] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-14 17:16:53] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-14 17:16:53] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-14 17:16:53] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-14 17:16:55] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-14 17:16:55] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-14 17:16:55] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-14 17:16:57] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-14 17:16:57] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-14 17:16:57] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:16:59] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-14 17:16:59] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-14 17:16:59] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:16:59] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-14 17:16:59] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-14 17:16:59] INFO     cdp_agent - Removed 268 duplicate rows
+[2026-05-14 17:16:59] INFO     cdp_agent - Clean dataset: 6740 rows
+[2026-05-14 17:17:21] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2024_master.xlsx
+[2026-05-14 17:17:21] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2024.csv
+[2026-05-14 17:17:21] INFO     cdp_agent - Year 2024 complete | clean=6740 raw=7008 failed=0
+[2026-05-14 17:17:21] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-14 17:17:21] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:17:21] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-14 17:17:23] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-14 17:17:23] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-14 17:17:23] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-14 17:17:25] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-14 17:17:25] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-14 17:17:26] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-14 17:17:28] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-14 17:17:28] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-14 17:17:28] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:17:29] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-14 17:17:30] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-14 17:17:30] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:17:30] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-14 17:17:30] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-14 17:17:30] INFO     cdp_agent - Removed 237 duplicate rows
+[2026-05-14 17:17:30] WARNING  cdp_agent - Non-standard values in climate_score: ['E']
+[2026-05-14 17:17:30] WARNING  cdp_agent - Non-standard values in water_score: ['E']
+[2026-05-14 17:17:30] WARNING  cdp_agent - Non-standard values in forests_score: ['E']
+[2026-05-14 17:17:30] INFO     cdp_agent - Clean dataset: 31358 rows
+[2026-05-14 17:19:07] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2025_master.xlsx
+[2026-05-14 17:19:07] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2025.csv
+[2026-05-14 17:19:07] INFO     cdp_agent - Year 2025 complete | clean=31358 raw=31595 failed=0
+[2026-05-14 17:19:07] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-14 17:22:45] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-14 17:22:45] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-14 17:22:45] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:22:45] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-14 17:22:47] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-14 17:22:47] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-14 17:22:47] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-14 17:22:49] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-14 17:22:49] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-14 17:22:50] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-14 17:22:51] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-14 17:22:51] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-14 17:22:51] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:22:53] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-14 17:22:53] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-14 17:22:53] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:22:53] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-14 17:22:53] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-14 17:22:53] INFO     cdp_agent - Removed 268 duplicate rows
+[2026-05-14 17:22:53] INFO     cdp_agent - Clean dataset: 6740 rows
+[2026-05-14 17:23:16] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2024_master.xlsx
+[2026-05-14 17:23:16] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2024.csv
+[2026-05-14 17:23:16] INFO     cdp_agent - Year 2024 complete | clean=6740 raw=7008 failed=0
+[2026-05-14 17:23:16] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-14 17:23:16] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:23:16] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-14 17:23:18] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-14 17:23:19] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-14 17:23:19] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-14 17:23:20] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-14 17:23:22] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-14 17:23:23] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-14 17:23:25] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-14 17:23:25] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-14 17:23:25] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:23:27] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-14 17:23:27] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-14 17:23:27] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:23:27] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-14 17:23:27] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-14 17:23:28] INFO     cdp_agent - Removed 237 duplicate rows
+[2026-05-14 17:23:28] WARNING  cdp_agent - Non-standard values in climate_score: ['E']
+[2026-05-14 17:23:28] WARNING  cdp_agent - Non-standard values in water_score: ['E']
+[2026-05-14 17:23:28] WARNING  cdp_agent - Non-standard values in forests_score: ['E']
+[2026-05-14 17:23:28] INFO     cdp_agent - Clean dataset: 31358 rows
+[2026-05-14 17:25:27] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2025_master.xlsx
+[2026-05-14 17:25:27] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2025.csv
+[2026-05-14 17:25:27] INFO     cdp_agent - Year 2025 complete | clean=31358 raw=31595 failed=0
+[2026-05-14 17:25:27] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-14 17:25:31] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-14 17:25:31] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-14 17:25:31] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:25:31] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-14 17:25:33] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-14 17:25:33] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-14 17:25:33] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-14 17:25:35] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-14 17:25:35] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-14 17:25:35] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-14 17:25:37] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-14 17:25:37] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-14 17:25:37] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:25:39] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-14 17:25:39] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-14 17:25:39] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:25:39] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-14 17:25:39] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-14 17:25:39] INFO     cdp_agent - Removed 268 duplicate rows
+[2026-05-14 17:25:39] INFO     cdp_agent - Clean dataset: 6740 rows
+[2026-05-14 17:26:01] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2024_master.xlsx
+[2026-05-14 17:26:01] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2024.csv
+[2026-05-14 17:26:01] INFO     cdp_agent - Year 2024 complete | clean=6740 raw=7008 failed=0
+[2026-05-14 17:26:01] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-14 17:26:01] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:26:01] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-14 17:26:03] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-14 17:26:04] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-14 17:26:04] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-14 17:26:05] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-14 17:26:06] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-14 17:26:07] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-14 17:26:08] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-14 17:26:09] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-14 17:26:09] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:26:10] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-14 17:26:11] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-14 17:26:11] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:26:11] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-14 17:26:11] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-14 17:26:11] INFO     cdp_agent - Removed 237 duplicate rows
+[2026-05-14 17:26:11] WARNING  cdp_agent - Non-standard values in climate_score: ['E']
+[2026-05-14 17:26:11] WARNING  cdp_agent - Non-standard values in water_score: ['E']
+[2026-05-14 17:26:11] WARNING  cdp_agent - Non-standard values in forests_score: ['E']
+[2026-05-14 17:26:11] INFO     cdp_agent - Clean dataset: 31358 rows
+[2026-05-14 17:28:04] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2025_master.xlsx
+[2026-05-14 17:28:04] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2025.csv
+[2026-05-14 17:28:04] INFO     cdp_agent - Year 2025 complete | clean=31358 raw=31595 failed=0
+[2026-05-14 17:28:04] INFO     cdp_agent - All done. Check outputs/ directory for results.
+[2026-05-14 17:28:07] INFO     cdp_agent - CDP Scraping Agent starting | years=[2024, 2025]
+[2026-05-14 17:28:07] INFO     cdp_agent - Progress reset for year 2024
+[2026-05-14 17:28:07] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:28:07] INFO     cdp_agent - Starting scrape for year 2024 | URL: https://cdp.net/en/data/scores-2024
+[2026-05-14 17:28:09] INFO     cdp_agent - [FLOURISH] Fetching viz 24440300 ...
+[2026-05-14 17:28:10] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company Name', 'Climate', 'Forests', 'Water'] | data rows: 554
+[2026-05-14 17:28:10] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 554 records
+[2026-05-14 17:28:11] INFO     cdp_agent - [FLOURISH] Fetching viz 24439805 ...
+[2026-05-14 17:28:12] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Climate', 'Forests', 'Water'] | data rows: 6452
+[2026-05-14 17:28:12] INFO     cdp_agent - [PARSE] public_scores | parsed 6452 records
+[2026-05-14 17:28:13] INFO     cdp_agent - [FLOURISH] Fetching viz 23350795 ...
+[2026-05-14 17:28:14] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country', 'Score'] | data rows: 112
+[2026-05-14 17:28:14] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:28:15] INFO     cdp_agent - [FLOURISH] Fetching viz 23350983 ...
+[2026-05-14 17:28:16] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country', 'Final Score'] | data rows: 2
+[2026-05-14 17:28:16] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:28:16] INFO     cdp_agent - [SCRAPE] Year 2024 | total records: 7008 | failed: 0
+[2026-05-14 17:28:16] INFO     cdp_agent - Processing 7008 raw records...
+[2026-05-14 17:28:16] INFO     cdp_agent - Removed 268 duplicate rows
+[2026-05-14 17:28:16] INFO     cdp_agent - Clean dataset: 6740 rows
+[2026-05-14 17:28:36] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2024_master.xlsx
+[2026-05-14 17:28:37] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2024.csv
+[2026-05-14 17:28:37] INFO     cdp_agent - Year 2024 complete | clean=6740 raw=7008 failed=0
+[2026-05-14 17:28:37] INFO     cdp_agent - Progress reset for year 2025
+[2026-05-14 17:28:37] INFO     cdp_agent - ======================================================================
+[2026-05-14 17:28:37] INFO     cdp_agent - Starting scrape for year 2025 | URL: https://www.cdp.net/en/data/scores
+[2026-05-14 17:28:38] INFO     cdp_agent - [FLOURISH] Fetching viz 28119907 ...
+[2026-05-14 17:28:39] INFO     cdp_agent - [PARSE] corporate_a_list | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 900
+[2026-05-14 17:28:39] INFO     cdp_agent - [PARSE] corporate_a_list | parsed 900 records
+[2026-05-14 17:28:40] INFO     cdp_agent - [FLOURISH] Fetching viz 28119771 ...
+[2026-05-14 17:28:41] INFO     cdp_agent - [PARSE] public_scores | headers: ['Company name', 'Country / Area', 'Climate', 'Forests', 'Water'] | data rows: 30693
+[2026-05-14 17:28:42] INFO     cdp_agent - [PARSE] public_scores | parsed 30693 records
+[2026-05-14 17:28:44] INFO     cdp_agent - [FLOURISH] Fetching viz 26848103 ...
+[2026-05-14 17:28:44] INFO     cdp_agent - [PARSE] cities_a_list | headers: ['City', 'Country/area', 'Score'] | data rows: 121
+[2026-05-14 17:28:44] INFO     cdp_agent - [PARSE] cities_a_list | parsed 0 records
+[2026-05-14 17:28:46] INFO     cdp_agent - [FLOURISH] Fetching viz 26848239 ...
+[2026-05-14 17:28:46] INFO     cdp_agent - [PARSE] states_regions | headers: ['Name', 'Country/area', 'Score'] | data rows: 2
+[2026-05-14 17:28:46] INFO     cdp_agent - [PARSE] states_regions | parsed 2 records
+[2026-05-14 17:28:46] INFO     cdp_agent - [SCRAPE] Year 2025 | total records: 31595 | failed: 0
+[2026-05-14 17:28:46] INFO     cdp_agent - Processing 31595 raw records...
+[2026-05-14 17:28:46] INFO     cdp_agent - Removed 237 duplicate rows
+[2026-05-14 17:28:46] WARNING  cdp_agent - Non-standard values in climate_score: ['E']
+[2026-05-14 17:28:46] WARNING  cdp_agent - Non-standard values in water_score: ['E']
+[2026-05-14 17:28:46] WARNING  cdp_agent - Non-standard values in forests_score: ['E']
+[2026-05-14 17:28:46] INFO     cdp_agent - Clean dataset: 31358 rows
+[2026-05-14 17:30:22] INFO     cdp_agent - [EXPORT] Excel saved: D:\New folder\cdp-database\outputs\cdp_2025_master.xlsx
+[2026-05-14 17:30:22] INFO     cdp_agent - [EXPORT] Raw CSV saved: D:\New folder\cdp-database\outputs\raw_2025.csv
+[2026-05-14 17:30:22] INFO     cdp_agent - Year 2025 complete | clean=31358 raw=31595 failed=0
+[2026-05-14 17:30:22] INFO     cdp_agent - All done. Check outputs/ directory for results.

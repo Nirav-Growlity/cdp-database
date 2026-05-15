@@ -1,339 +1,1432 @@
-﻿company_name,normalized_company_name,country,theme,2024_score,2025_score,2024_score_numeric,2025_score_numeric,score_drop_levels,downgrade_severity
-AGASUS S/A,agasus s a,Brazil,Climate,B,D,7,3,4,Severe
-Altman Solon,altman solon,United States of America,Climate,B,D,7,3,4,Severe
-Aspire Bakeries LLC,aspire bakeries,United States of America,Climate,B,D,7,3,4,Severe
-BAE Systems,bae,United Kingdom,Climate,B,D,7,3,4,Severe
-CCP CONTACT PROBES,ccp contact probes,"Taiwan, China",Climate,B,D,7,3,4,Severe
-"Catalent, Inc.",catalent,United States of America,Climate,B,D,7,3,4,Severe
-Cosan Lubrificantes e Especialidades S.A. (Moove),cosan lubrificantes e especialidades s a moove,Brazil,Climate,B,D,7,3,4,Severe
-EUTELSAT COMMUNICATION,eutelsat communication,France,Climate,B,D,7,3,4,Severe
-Elos Medtech AB,elos medtech,Sweden,Climate,B,D,7,3,4,Severe
-Empresas COPEC S.A.,empresas copec s a,Chile,Climate,B,D,7,3,4,Severe
-EnerSys,enersys,United States of America,Water,B,D,7,3,4,Severe
-Headlam Group,headlam,United Kingdom,Climate,B,D,7,3,4,Severe
-IKK Holdings Inc.,ikk,Japan,Climate,B,D,7,3,4,Severe
-Intrum AB,intrum,Sweden,Climate,B,D,7,3,4,Severe
-KASAI KOGYO CO. LTD.,kasai kogyo,Japan,Climate,B,D,7,3,4,Severe
-"Lianhe Aigen Pharma Co.,Ltd.",lianhe aigen pharma,Mainland China,Climate,B,D,7,3,4,Severe
-"Lianhe Chemical Technology Co., Ltd.",lianhe chemical,Mainland China,Climate,B,D,7,3,4,Severe
-Lindab AB,lindab,Sweden,Climate,B,D,7,3,4,Severe
-Minds + Assembly LLC,minds and assembly,United States of America,Climate,B,D,7,3,4,Severe
-"NIPPON SEIKI CO., LTD.",nippon seiki,Japan,Climate,B,D,7,3,4,Severe
-"Nissin Shoji Co.,Ltd.",nissin shoji,Japan,Climate,B,D,7,3,4,Severe
-SBM Offshore,sbm offshore,Netherlands,Climate,B,D,7,3,4,Severe
-SPG,spg,Korea (The Republic of),Climate,B,D,7,3,4,Severe
-SWEDENCARE,swedencare,Sweden,Climate,B,D,7,3,4,Severe
-Shenglan Technology Co. Ltd.,shenglan,Mainland China,Climate,B,D,7,3,4,Severe
-"Shenzhen Skyworth Digital Technology Co., Ltd",shenzhen skyworth digital,Mainland China,Climate,B,D,7,3,4,Severe
-"Sumitomo Electric Industries, Ltd.",sumitomo electric,Japan,Climate,B,D,7,3,4,Severe
-"Sunfar Computer CO., LTD",sunfar computer,"Taiwan, China",Climate,B,D,7,3,4,Severe
-"Taiwan Chinsan Electronics Industrial Co., Ltd.",taiwan chinsan electronics industrial,"Taiwan, China",Climate,B,D,7,3,4,Severe
-Tecnicas Reunidas,tecnicas reunidas,Spain,Climate,A,C,9,5,4,Severe
-Top Glove Corporation Bhd,top glove,Malaysia,Climate,B,D,7,3,4,Severe
-Union Materials Corp,union materials,Korea (The Republic of),Climate,B,D,7,3,4,Severe
-WOOSU AMS CO. LTD,woosu ams,Korea (The Republic of),Climate,B,D,7,3,4,Severe
-Wincanton plc,wincanton,United Kingdom,Climate,B,D,7,3,4,Severe
-ZERO CARBON LOGISTICS S/A,zero carbon logistics s a,Brazil,Climate,B,D,7,3,4,Severe
-"ZHEJIANG FORE MACHINERY & ELECTRONIC CO., LTD.",zhejiang fore machinery and electronic,Mainland China,Climate,B,D,7,3,4,Severe
-"ikuyo Co.,Ltd.",ikuyo,Japan,Climate,B,D,7,3,4,Severe
-ADP (Aeroports de Paris),adp aeroports de paris,France,Climate,A,B,9,7,2,Moderate
-ADVANCED DRAINAGE SYSTEMS INC,advanced drainage,United States of America,Water,C,D,5,3,2,Moderate
-AEON REIT Investment Corporation,aeon reit investment,Japan,Climate,C,D,5,3,2,Moderate
-AGILITI,agiliti,United States of America,Climate,C,D,5,3,2,Moderate
-AKFEN HOLDING ANONIM SIRKETI,akfen holding anonim sirketi,Türkiye,Climate,B,C,7,5,2,Moderate
-ALRO,alro,Romania,Water,B,C,7,5,2,Moderate
-AMERICAN STATES WATER CO,american states water,United States of America,Climate,B,C,7,5,2,Moderate
-APERAM,aperam,Luxembourg,Climate,B,C,7,5,2,Moderate
-"ASE Technology Holding Co., Ltd.",ase technology,"Taiwan, China",Climate,A,B,9,7,2,Moderate
-ASOS,asos,United Kingdom,Climate,C,D,5,3,2,Moderate
-AUCNET INC.,aucnet,Japan,Water,C,D,5,3,2,Moderate
-Agilent Technologies Inc.,agilent,United States of America,Climate,C,D,5,3,2,Moderate
-Aldar Properties,aldar properties,United Arab Emirates,Climate,C,D,5,3,2,Moderate
-Amadeus FiRe AG,amadeus fire,Germany,Climate,C,D,5,3,2,Moderate
-Ambev S.A,ambev s a,Brazil,Climate,B,C,7,5,2,Moderate
-Apical Group Ltd,apical,Malaysia,Climate,C,D,5,3,2,Moderate
-Aptiv,aptiv,United States of America,Climate,A,B,9,7,2,Moderate
-Aramark Corporation,aramark,United States of America,Climate,B,C,7,5,2,Moderate
-Archer Daniels Midland,archer daniels midland,United States of America,Climate,B,C,7,5,2,Moderate
-Argosy Research Inc.,argosy research,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-B&M European Value Retail SA,b and m european value retail,Luxembourg,Climate,B,C,7,5,2,Moderate
-BADGER METER,badger meter,United States of America,Climate,C,D,5,3,2,Moderate
-BOC Aviation Limited,boc aviation,Singapore,Climate,C,D,5,3,2,Moderate
-BORÇELİK ÇELİK SANAYİİ TİCARET A.Ş.,borcelik celik sanayii ticaret a s,Türkiye,Climate,A,B,9,7,2,Moderate
-BRACELL SP CELULOSE LTDA,bracell sp celulose ltda,Brazil,Climate,B,C,7,5,2,Moderate
-BRACELL SP CELULOSE LTDA,bracell sp celulose ltda,Brazil,Water,B,C,7,5,2,Moderate
-Banco do Nordeste do Brasil S.A.,banco do nordeste do brasil s a,Brazil,Climate,C,D,5,3,2,Moderate
-Bausch + Lomb Corporation,bausch and lomb,United States of America,Climate,C,D,5,3,2,Moderate
-Bechtle AG,bechtle,Germany,Climate,C,D,5,3,2,Moderate
-"Blue Pacific Flavors, Inc.",blue pacific flavors,United States of America,Climate,B,C,7,5,2,Moderate
-Boralex Inc,boralex,Canada,Climate,B,C,7,5,2,Moderate
-CANACOL ENERGY LTD.,canacol energy,Colombia,Climate,B,C,7,5,2,Moderate
-CANADIAN SOLAR,canadian solar,Canada,Climate,B,C,7,5,2,Moderate
-CASS INFORMATION SYSTEMS,cass information,United States of America,Climate,C,D,5,3,2,Moderate
-"CHENG SHIN RUBBER INDUSTRY CO., LTD",cheng shin rubber,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-CK Infrastructure Holdings,ck infrastructure,"Hong Kong, China",Climate,B,C,7,5,2,Moderate
-CLINIGEN GROUP PLC,clinigen,United Kingdom,Climate,B,C,7,5,2,Moderate
-"COSCO Shipping Logistics (Chongqing) Co., Ltd.",cosco shipping logistics chongqing,Mainland China,Climate,B,C,7,5,2,Moderate
-COUCHBASE INC,couchbase,United States of America,Climate,B,C,7,5,2,Moderate
-Caerus PikCo S.à r.l.,caerus pikco s a r l,Luxembourg,Climate,C,D,5,3,2,Moderate
-Caleres Inc,caleres,United States of America,Climate,C,D,5,3,2,Moderate
-Canadian Pacific Kansas City Limited,canadian pacific kansas city,Canada,Climate,B,C,7,5,2,Moderate
-Canary Wharf Group Plc,canary wharf,United Kingdom,Climate,B,C,7,5,2,Moderate
-Capricorn Energy Plc,capricorn energy,United Kingdom,Climate,B,C,7,5,2,Moderate
-Caramuru Alimentos SA,caramuru alimentos,Brazil,Climate,C,D,5,3,2,Moderate
-"Catalent, Inc.",catalent,United States of America,Water,B,C,7,5,2,Moderate
-Cawachi Ltd,cawachi,Japan,Climate,C,D,5,3,2,Moderate
-Central Asia Metals plc,central asia metals,United Kingdom,Climate,B,C,7,5,2,Moderate
-Centre Testing International Group Co Ltd,centre testing international,Mainland China,Climate,B,C,7,5,2,Moderate
-China Hongqiao Group Limited,china hongqiao,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
-China Industrial Securities International Financial Group Limited,china industrial securities international financial,"Hong Kong, China",Climate,B,C,7,5,2,Moderate
-China Shenhua Energy,china shenhua energy,Mainland China,Climate,C,D,5,3,2,Moderate
-"Choice Hotels International, Inc.",choice hotels,United States of America,Water,C,D,5,3,2,Moderate
-Clarkson Plc,clarkson,United Kingdom,Climate,B,C,7,5,2,Moderate
-Cloetta AB,cloetta,Sweden,Climate,B,C,7,5,2,Moderate
-Coloplast A/S,coloplast a s,Denmark,Climate,B,C,7,5,2,Moderate
-ComfortDelGro Corporation Limited,comfortdelgro,Singapore,Climate,B,C,7,5,2,Moderate
-CommonSpirit Health,commonspirit health,United States of America,Climate,B,C,7,5,2,Moderate
-Comp S.A.,comp s a,Poland,Climate,B,C,7,5,2,Moderate
-Converge ICT Solutions Inc,converge ict,Philippines,Climate,B,C,7,5,2,Moderate
-Coretronic Group,coretronic,"Taiwan, China",Water,A,B,9,7,2,Moderate
-Corp Financiera Colombiana SA,corp financiera colombiana,Colombia,Climate,B,C,7,5,2,Moderate
-"Corporación Acciona Energías Renovables, S.A.",corporacion acciona energias renovables s a,Spain,Climate,A,B,9,7,2,Moderate
-Costco Wholesale Corporation,costco wholesale,United States of America,Climate,B,C,7,5,2,Moderate
-Cresco,cresco,Japan,Climate,C,D,5,3,2,Moderate
-Cury Construtora e Incorporadora S.A.,cury construtora e incorporadora s a,Brazil,Climate,C,D,5,3,2,Moderate
-DEVOTEAM,devoteam,France,Climate,B,C,7,5,2,Moderate
-DO & CO AG,do and,Austria,Climate,B,C,7,5,2,Moderate
-DR. KAISER DIAMANTWERKZEUGE GmbH & Co. KG,dr kaiser diamantwerkzeuge gmbh and,Germany,Climate,B,C,7,5,2,Moderate
-Daewoo E&C,daewoo e and c,Korea (The Republic of),Climate,A,B,9,7,2,Moderate
-"Dai Nippon Toryo Company,Limited",dai nippon toryo company,Japan,Climate,C,D,5,3,2,Moderate
-"Daito Pharmaceutical Co.,Ltd.",daito pharmaceutical,Japan,Forests,C,D,5,3,2,Moderate
-Dana,dana,United States of America,Climate,B,C,7,5,2,Moderate
-Dangote Sugar Refinery,dangote sugar refinery,Nigeria,Water,B,C,7,5,2,Moderate
-Darling Ingredients Inc,darling ingredients,United States of America,Climate,C,D,5,3,2,Moderate
-Deckers Outdoor Corp.,deckers outdoor,United States of America,Water,B,C,7,5,2,Moderate
-Deutsche Börse AG,deutsche borse,Germany,Climate,B,C,7,5,2,Moderate
-Diploma Plc,diploma,United Kingdom,Climate,B,C,7,5,2,Moderate
-Docusign,docusign,United States of America,Climate,B,C,7,5,2,Moderate
-Dustin Group AB,dustin,Sweden,Climate,C,D,5,3,2,Moderate
-"EAGLE INDUSTRY CO., LTD.",eagle,Japan,Climate,B,C,7,5,2,Moderate
-ELECTROLUX PROFESSIONAL AB,electrolux professional,Sweden,Climate,B,C,7,5,2,Moderate
-ENDA ENERJI HOLDING ANONIM SIRKETI,enda enerji holding anonim sirketi,Türkiye,Climate,B,C,7,5,2,Moderate
-ENN Natural Gas Co Ltd,enn natural gas,Mainland China,Climate,B,C,7,5,2,Moderate
-ENPLAS CORPORATION,enplas,Japan,Climate,B,C,7,5,2,Moderate
-EOPTOLINK TECHNOLOGY INC. LTD,eoptolink,Mainland China,Climate,C,D,5,3,2,Moderate
-EUROFINS SCIENTIFIC SE,eurofins scientific,France,Climate,C,D,5,3,2,Moderate
-"EXEO Group, Inc.",exeo,Japan,Climate,A,B,9,7,2,Moderate
-Emirates,emirates,United Arab Emirates,Climate,C,D,5,3,2,Moderate
-Enel Distribuição São Paulo,enel distribuicao sao paulo,Brazil,Climate,B,C,7,5,2,Moderate
-EnerSys,enersys,United States of America,Climate,C,D,5,3,2,Moderate
-Engel,engel,Austria,Climate,A,B,9,7,2,Moderate
-Entain,entain,Isle of Man,Water,C,D,5,3,2,Moderate
-Episil-Precision Inc.,episil precision,"Taiwan, China",Climate,C,D,5,3,2,Moderate
-Evertop Wire Cable Corporation,evertop wire cable,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-Exxaro Resources Ltd,exxaro resources,South Africa,Climate,B,C,7,5,2,Moderate
-FORTESCUE LTD,fortescue,Australia,Climate,B,C,7,5,2,Moderate
-"FREEWON CHINA CO., LTD.",freewon china,Mainland China,Climate,C,D,5,3,2,Moderate
-"Fabrinet Co., Ltd",fabrinet,Thailand,Water,B,C,7,5,2,Moderate
-Formosa Sumco Technology Corporation,formosa sumco,"Taiwan, China",Climate,A,B,9,7,2,Moderate
-"Foshan NationStar Optoelectronics Co.,Ltd",foshan nationstar optoelectronics,Mainland China,Climate,C,D,5,3,2,Moderate
-GRAB HOLDINGS A,grab holdings a,Singapore,Climate,C,D,5,3,2,Moderate
-GUNZE LIMITED,gunze,Japan,Climate,B,C,7,5,2,Moderate
-Geberit AG,geberit,Switzerland,Water,B,C,7,5,2,Moderate
-Genel Energy plc,genel energy,United Kingdom,Water,B,C,7,5,2,Moderate
-Gentex Corp.,gentex,United States of America,Climate,B,C,7,5,2,Moderate
-Gentherm,gentherm,United States of America,Climate,C,D,5,3,2,Moderate
-Glanbia PLC,glanbia,Ireland,Climate,C,D,5,3,2,Moderate
-Grupo Elecnor,grupo elecnor,Spain,Climate,A,B,9,7,2,Moderate
-Guidehouse,guidehouse,United States of America,Climate,C,D,5,3,2,Moderate
-"Guun Co.,Ltd",guun,Japan,Climate,B,C,7,5,2,Moderate
-H.B. Fuller,h b fuller,United States of America,Climate,B,C,7,5,2,Moderate
-"HARADA INDUSTRY CO., LTD.",harada,Japan,Climate,B,C,7,5,2,Moderate
-HUGO BOSS AG,hugo boss,Germany,Climate,B,C,7,5,2,Moderate
-HUTCHMED (CHINA) LIMITED,hutchmed china,"Hong Kong, China",Water,C,D,5,3,2,Moderate
-HYPERTEC,hypertec,Canada,Climate,B,C,7,5,2,Moderate
-Hana Financial Group,hana financial,Korea (The Republic of),Climate,A,B,9,7,2,Moderate
-"Hanmi Pharmaceutical Co., Ltd.",hanmi pharmaceutical,Korea (The Republic of),Climate,B,C,7,5,2,Moderate
-"Hanyu Group Joint-Stock Co.,Ltd.",hanyu group joint stock,Mainland China,Climate,C,D,5,3,2,Moderate
-Helvetia Holding AG,helvetia,Switzerland,Climate,B,C,7,5,2,Moderate
-Heraeus Precious Metals,heraeus precious metals,Germany,Climate,B,C,7,5,2,Moderate
-Hexpol AB,hexpol,Sweden,Climate,B,C,7,5,2,Moderate
-IMCD,imcd,Netherlands,Climate,B,C,7,5,2,Moderate
-IOI Corporation Berhad,ioi corporation berhad,Malaysia,Water,B,C,7,5,2,Moderate
-"Impress Holdings, Inc.",impress,Japan,Climate,B,C,7,5,2,Moderate
-Industrias Peñoles,industrias penoles,Mexico,Climate,B,C,7,5,2,Moderate
-Infotel,infotel,France,Climate,B,C,7,5,2,Moderate
-Jacobs Solutions Inc.,jacobs,United States of America,Climate,B,C,7,5,2,Moderate
-"Japan Aviation Electronics Industry, Limited",japan aviation electronics,Japan,Climate,C,D,5,3,2,Moderate
-KCE Electronics Public Company Limited,kce electronics public company,Thailand,Climate,B,C,7,5,2,Moderate
-KING SLIDE WORKS CO LTD,king slide works,"Taiwan, China",Water,C,D,5,3,2,Moderate
-Karsten Cosmetic Gifts Pty. Ltd.,karsten cosmetic gifts pty,Mainland China,Climate,C,D,5,3,2,Moderate
-KazMunayGas National Company JCS,kazmunaygas national company jcs,Kazakhstan,Water,B,C,7,5,2,Moderate
-Keller,keller,United Kingdom,Water,C,D,5,3,2,Moderate
-Kenvue Inc.,kenvue,United States of America,Forests,B,C,7,5,2,Moderate
-Kinik Company,kinik company,"Taiwan, China",Water,B,C,7,5,2,Moderate
-Kinross Gold Corporation,kinross gold,Canada,Climate,C,D,5,3,2,Moderate
-"Kintetsu Group Holdings Co.,Ltd.",kintetsu group,Japan,Climate,B,C,7,5,2,Moderate
-Kite Realty Group Trust,kite realty group trust,United States of America,Climate,C,D,5,3,2,Moderate
-Kite Realty Group Trust,kite realty group trust,United States of America,Water,C,D,5,3,2,Moderate
-Klöckner & Co SE,klockner and,Germany,Climate,B,C,7,5,2,Moderate
-LG Chem Ltd,lg chem,Korea (The Republic of),Water,B,C,7,5,2,Moderate
-LG Electronics,lg electronics,Korea (The Republic of),Water,C,D,5,3,2,Moderate
-LIFE CORPORATION,life,Japan,Climate,C,D,5,3,2,Moderate
-LONGWELL,longwell,Mainland China,Water,C,D,5,3,2,Moderate
-LPP S.A.,lpp s a,Poland,Climate,B,C,7,5,2,Moderate
-LX Hausys,lx hausys,Korea (The Republic of),Climate,B,C,7,5,2,Moderate
-Loblaw Companies Limited,loblaw companies,Canada,Climate,B,C,7,5,2,Moderate
-"Logoplaste Consultores Tecnicos, SA",logoplaste consultores tecnicos,Portugal,Climate,A,B,9,7,2,Moderate
-Loomis AB,loomis,United Kingdom,Climate,B,C,7,5,2,Moderate
-MARUBUN CORPORATION,marubun,Japan,Climate,C,D,5,3,2,Moderate
-MATERIALISE,materialise,Belgium,Climate,C,D,5,3,2,Moderate
-MATERIALISE,materialise,Belgium,Water,C,D,5,3,2,Moderate
-MEIWA CORPORATION,meiwa,Japan,Climate,B,C,7,5,2,Moderate
-"MIN AIK TECHNOLOGY CO., LTD.",min aik,"Taiwan, China",Climate,C,D,5,3,2,Moderate
-MK ELECTRON,mk electron,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
-"MSA Safety, Inc.",msa safety,United States of America,Climate,C,D,5,3,2,Moderate
-Mango,mango,Spain,Climate,B,C,7,5,2,Moderate
-Medmix,medmix,Switzerland,Climate,A,B,9,7,2,Moderate
-Meiji Holdings Co Ltd,meiji,Japan,Climate,A,B,9,7,2,Moderate
-Messer SE & Co. KGaA,messer se and,Germany,Climate,B,C,7,5,2,Moderate
-Messer SE & Co. KGaA,messer se and,Germany,Water,C,D,5,3,2,Moderate
-MongoDB Inc.,mongodb,United States of America,Climate,B,C,7,5,2,Moderate
-Moonpig Group plc,moonpig,United Kingdom,Climate,B,C,7,5,2,Moderate
-NFI Group Inc.,nfi,Canada,Climate,C,D,5,3,2,Moderate
-"NIPPON PARKING DEVELOPMENT Co., Ltd.",nippon parking development,Japan,Climate,C,D,5,3,2,Moderate
-NIPPON SANSO HOLDINGS CORPORATION,nippon sanso,Japan,Climate,A,B,9,7,2,Moderate
-NKT Cables Group A/S,nkt cables group a s,Denmark,Water,C,D,5,3,2,Moderate
-"NOMURA Co.,Ltd.",nomura,Japan,Climate,B,C,7,5,2,Moderate
-NP3 Fastigheter AB,np3 fastigheter,Sweden,Climate,B,C,7,5,2,Moderate
-NVIDIA Corporation,nvidia,United States of America,Water,B,C,7,5,2,Moderate
-NaaS Technology Inc.,naas,Cayman Islands,Climate,A,B,9,7,2,Moderate
-NagaCorp Limited,nagacorp,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
-Neste Oyj,neste oyj,Finland,Forests,B,C,7,5,2,Moderate
-Nissin Corporation,nissin,Japan,Climate,B,C,7,5,2,Moderate
-Nitta Gelatin Inc.,nitta gelatin,Japan,Climate,C,D,5,3,2,Moderate
-Nitta Gelatin Inc.,nitta gelatin,Japan,Forests,C,D,5,3,2,Moderate
-Nitta Gelatin Inc.,nitta gelatin,Japan,Water,C,D,5,3,2,Moderate
-"Nomura Real Estate Holdings, Inc.",nomura real estate,Japan,Climate,A,B,9,7,2,Moderate
-Nordzucker,nordzucker,Germany,Water,B,C,7,5,2,Moderate
-Norma Group,norma,Germany,Climate,B,C,7,5,2,Moderate
-"ODK Solutions Company,Ltd.",odk solutions company,Japan,Climate,B,C,7,5,2,Moderate
-ORLEN S.A.,orlen s a,Poland,Climate,B,C,7,5,2,Moderate
-Omya International AG,omya,Switzerland,Climate,C,D,5,3,2,Moderate
-Onto Innovation Inc. (Nanometrics + Rudolph),onto innovation inc nanometrics and rudolph,United States of America,Water,B,C,7,5,2,Moderate
-Optiva,optiva,Canada,Climate,B,C,7,5,2,Moderate
-Oriola Oyj,oriola oyj,Finland,Climate,C,D,5,3,2,Moderate
-Otsuka Corporation,otsuka,Japan,Climate,A,B,9,7,2,Moderate
-Oxygen Development Dr Limited,oxygen development dr,Dominican Republic,Climate,C,D,5,3,2,Moderate
-PARK CAM SANAYI VE TICARET ANONIM SIRKETI,park cam sanayi ve ticaret anonim sirketi,Türkiye,Climate,B,C,7,5,2,Moderate
-PHARMANUTRA,pharmanutra,Italy,Climate,B,C,7,5,2,Moderate
-PLAZA SA,plaza,Chile,Climate,C,D,5,3,2,Moderate
-"PPG Industries, Inc.",ppg,United States of America,Climate,C,D,5,3,2,Moderate
-PTT Exploration & Production Public Company Limited,ptt exploration and production public company,Thailand,Climate,B,C,7,5,2,Moderate
-"Pacific Metals Co., Ltd.",pacific metals,Japan,Climate,C,D,5,3,2,Moderate
-Pact Group Holdings,pact,Australia,Climate,C,D,5,3,2,Moderate
-Palantir Technologies Inc,palantir,United States of America,Climate,C,D,5,3,2,Moderate
-Parker-Hannifin Corporation,parker hannifin,United States of America,Water,C,D,5,3,2,Moderate
-Petrofac Services Ltd,petrofac,United Kingdom,Climate,B,C,7,5,2,Moderate
-Petronas Chemicals Group Berhad,petronas chemicals group berhad,Malaysia,Climate,C,D,5,3,2,Moderate
-Pinnacle Investment Management Group,pinnacle investment management,Australia,Climate,C,D,5,3,2,Moderate
-PrairieSky Royalty Ltd,prairiesky royalty,Canada,Water,B,C,7,5,2,Moderate
-Precision Castparts Corp,precision castparts,United States of America,Climate,C,D,5,3,2,Moderate
-Pregis Corporation,pregis,United States of America,Climate,B,C,7,5,2,Moderate
-Priner Serviços Industriais,priner servicos industriais,Brazil,Climate,C,D,5,3,2,Moderate
-Priner Serviços Industriais,priner servicos industriais,Brazil,Water,C,D,5,3,2,Moderate
-Public Storage,public storage,United States of America,Climate,B,C,7,5,2,Moderate
-PureTech Health,puretech health,United States of America,Climate,B,C,7,5,2,Moderate
-Quanta Storage Inc.,quanta storage,"Taiwan, China",Climate,C,D,5,3,2,Moderate
-Quanta Storage Inc.,quanta storage,"Taiwan, China",Water,C,D,5,3,2,Moderate
-"RHYTHM CO.,LTD.",rhythm,Japan,Climate,C,D,5,3,2,Moderate
-"RIKEN VITAMIN CO.,LTD.",riken vitamin,Japan,Water,B,C,7,5,2,Moderate
-"Rakuten Group, Inc.",rakuten,Japan,Climate,A,B,9,7,2,Moderate
-Raubex Group Limited,raubex,South Africa,Climate,C,D,5,3,2,Moderate
-Raubex Group Limited,raubex,South Africa,Water,C,D,5,3,2,Moderate
-Redefine Properties Ltd,redefine properties,South Africa,Climate,B,C,7,5,2,Moderate
-Redefine Properties Ltd,redefine properties,South Africa,Water,B,C,7,5,2,Moderate
-Ricardo Plc,ricardo,United Kingdom,Climate,B,C,7,5,2,Moderate
-Royal Unibrew,royal unibrew,Denmark,Climate,B,C,7,5,2,Moderate
-SCSK Corporation,scsk,Japan,Climate,A,B,9,7,2,Moderate
-SEG Automotive Germany GmbH,seg automotive germany,Germany,Climate,C,D,5,3,2,Moderate
-SEG Automotive Germany GmbH,seg automotive germany,Germany,Water,C,D,5,3,2,Moderate
-SHIBUYA CORPORATION,shibuya,Japan,Climate,C,D,5,3,2,Moderate
-SIIX Corporation,siix,Japan,Water,C,D,5,3,2,Moderate
-SQM Salar S.A.,sqm salar s a,Chile,Water,B,C,7,5,2,Moderate
-STMicroelectronics International NV,stmicroelectronics,Switzerland,Climate,A,B,9,7,2,Moderate
-SUBSEA 7 LIMITED,subsea 7,United Kingdom,Climate,C,D,5,3,2,Moderate
-SUNNY SIDE UP GROUP Inc.,sunny side up,Japan,Climate,B,C,7,5,2,Moderate
-SUNTAK CIRCUIT,suntak circuit,Mainland China,Climate,C,D,5,3,2,Moderate
-SUPERIOR INDUSTRIES INTERNATIONAL,superior,United States of America,Climate,B,C,7,5,2,Moderate
-SUPERMARKET INCOME REIT,supermarket income reit,United Kingdom,Climate,C,D,5,3,2,Moderate
-SUPERMARKET INCOME REIT,supermarket income reit,United Kingdom,Water,C,D,5,3,2,Moderate
-Sambomotors Corp,sambomotors,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
-Santos Brasil Participacoes SA,santos brasil participacoes,Brazil,Climate,B,C,7,5,2,Moderate
-Sateri,sateri,Mainland China,Climate,B,C,7,5,2,Moderate
-Scan Global Logistics,scan global logistics,Denmark,Climate,A,B,9,7,2,Moderate
-Seika Corporation,seika,Japan,Climate,B,C,7,5,2,Moderate
-Sensirion Holding AG,sensirion,Switzerland,Climate,B,C,7,5,2,Moderate
-Serica Energy,serica energy,United Kingdom,Climate,B,C,7,5,2,Moderate
-"Shanghai Bilibili Technology Co., Ltd.",shanghai bilibili,Mainland China,Water,C,D,5,3,2,Moderate
-Shangri-La Asia,shangri la asia,"Hong Kong, China",Water,B,C,7,5,2,Moderate
-"Shenzhen AV-Display Co., Ltd.",shenzhen av display,Mainland China,Climate,C,D,5,3,2,Moderate
-Shenzhen Honor Electronic,shenzhen honor electronic,Mainland China,Climate,C,D,5,3,2,Moderate
-"Shenzhen Skyworth Digital Technology Co., Ltd",shenzhen skyworth digital,Mainland China,Water,C,D,5,3,2,Moderate
-Sherwin-Williams Company,sherwin williams company,United States of America,Climate,B,C,7,5,2,Moderate
-Sho-Bond Holdings,sho bond,Japan,Water,C,D,5,3,2,Moderate
-Sixt SE,sixt,Germany,Climate,C,D,5,3,2,Moderate
-Skanska AB,skanska,Sweden,Climate,B,C,7,5,2,Moderate
-"Smithfield Foods, Inc.",smithfield foods,United States of America,Water,C,D,5,3,2,Moderate
-Software GmbH,software,Germany,Climate,B,C,7,5,2,Moderate
-Solaria Energia y Medio Ambiente SA,solaria energia y medio ambiente,Spain,Climate,B,C,7,5,2,Moderate
-Southern Gas Networks Plc,southern gas networks,United Kingdom,Climate,B,C,7,5,2,Moderate
-St. James Place,st james place,United Kingdom,Climate,B,C,7,5,2,Moderate
-Sugal,sugal,Portugal,Climate,C,D,5,3,2,Moderate
-Sumitomo Heavy Industries. Ltd.,sumitomo heavy,Japan,Climate,A,B,9,7,2,Moderate
-Sun Art Retail Group Ltd,sun art retail,Mainland China,Climate,B,C,7,5,2,Moderate
-Suzhou Mingzhi Technology Co. Ltd.,suzhou mingzhi,Mainland China,Climate,B,C,7,5,2,Moderate
-Séché Environnement,seche environnement,France,Climate,B,C,7,5,2,Moderate
-"TAIYO HOLDINGS CO., LTD.",taiyo,Japan,Climate,B,C,7,5,2,Moderate
-TAV HAVALİMANLARI HOLDİNG A.Ş.,tav havalimanlari holding a s,Türkiye,Climate,C,D,5,3,2,Moderate
-"TCI Co., Ltd",tci,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-TE Connectivity,te connectivity,United States of America,Climate,B,C,7,5,2,Moderate
-TEAM Co,team,Colombia,Water,B,C,7,5,2,Moderate
-TEKFEN HOLDİNG A.Ş.,tekfen holding a s,Türkiye,Climate,B,C,7,5,2,Moderate
-TETRA PAK,tetra pak,Sweden,Climate,A,B,9,7,2,Moderate
-"TOMOE ENGINEERING CO., LTD.",tomoe engineering,Japan,Climate,C,D,5,3,2,Moderate
-TRANSPORTES GABARDO,transportes gabardo,Brazil,Climate,C,D,5,3,2,Moderate
-TSRC Corp,tsrc,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-TSRC Corp,tsrc,"Taiwan, China",Water,B,C,7,5,2,Moderate
-"TaiSol Electronics Co., Ltd.",taisol electronics,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-Taiwan Mobile Co. Ltd.,taiwan mobile,"Taiwan, China",Climate,A,B,9,7,2,Moderate
-"Taiwan Semiconductor Co., Ltd.",taiwan semiconductor,"Taiwan, China",Climate,C,D,5,3,2,Moderate
-TeamViewer SE,teamviewer,Germany,Climate,B,C,7,5,2,Moderate
-The J.M. Smucker Company,the j m smucker company,United States of America,Climate,B,C,7,5,2,Moderate
-The Spar Group Ltd,the spar,South Africa,Forests,B,C,7,5,2,Moderate
-"Tongling Jieya Biologic Technology Stock Co.,Ltd",tongling jieya biologic technology stock,Mainland China,Climate,B,C,7,5,2,Moderate
-Trifast PLC,trifast,United Kingdom,Water,C,D,5,3,2,Moderate
-Trimble Inc.,trimble,United States of America,Climate,B,C,7,5,2,Moderate
-"Turvo International Co., Ltd.",turvo,"Taiwan, China",Climate,B,C,7,5,2,Moderate
-TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.,turkiye kalkinma ve yatirim bankasi a s,Türkiye,Climate,B,C,7,5,2,Moderate
-UNICK Corporation,unick,Korea (The Republic of),Climate,B,C,7,5,2,Moderate
-UNIVANCE CORPORATION,univance,Japan,Climate,B,C,7,5,2,Moderate
-Uber Technologies Inc.,uber,United States of America,Climate,B,C,7,5,2,Moderate
-Usinas Siderúrgicas de Minas Gerais S.A. Usiminas,usinas siderurgicas de minas gerais s a usiminas,Brazil,Water,B,C,7,5,2,Moderate
-VGP N.V.,vgp n v,Belgium,Climate,A,B,9,7,2,Moderate
-Vertiv Co,vertiv,United States of America,Climate,C,D,5,3,2,Moderate
-Viavi Solutions Inc.,viavi,United States of America,Climate,B,C,7,5,2,Moderate
-Vibra Energia,vibra energia,Brazil,Climate,B,C,7,5,2,Moderate
-"WAKACHIKU CONSTRUCTION CO.,LTD.",wakachiku construction,Japan,Climate,B,C,7,5,2,Moderate
-WKT-Letsch Produktions- und Handelsgesellschaft mit beschränkter Haftung,wkt letsch produktions und handelsgesellschaft mit beschrankter haftung,Germany,Climate,B,C,7,5,2,Moderate
-WORLD WIDE TECHNOLOGY HOLDING COMPANY,world wide technology holding company,United States of America,Climate,A,B,9,7,2,Moderate
-Waberer's International Nyrt,waberers international nyrt,Hungary,Climate,C,D,5,3,2,Moderate
-Wafer Works Corporation,wafer works,"Taiwan, China",Water,B,C,7,5,2,Moderate
-YOUGOV PLC,yougov,United Kingdom,Climate,C,D,5,3,2,Moderate
-ZHEJIANG PRULDE ELECTRIC APPLIANCE CO. LTD,zhejiang prulde electric appliance,Mainland China,Climate,B,C,7,5,2,Moderate
-ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.,zorlu enerji elektrik uretim a s,Türkiye,Water,B,C,7,5,2,Moderate
-Zaptec ASA,zaptec asa,Norway,Climate,B,C,7,5,2,Moderate
-"Zhongtian Broadband Technology Co., Ltd",zhongtian broadband,Mainland China,Climate,C,D,5,3,2,Moderate
-"Zhongtian Energy Storage Technology Co., Ltd.",zhongtian energy storage,Mainland China,Climate,B,C,7,5,2,Moderate
-Zip Co Ltd,zip,Australia,Climate,C,D,5,3,2,Moderate
-"nCino, Inc.",ncino,United States of America,Climate,C,D,5,3,2,Moderate
+﻿company_name,country,theme,2024_score,2025_score,2024_score_numeric,2025_score_numeric,score_drop_levels,downgrade_severity
+"Benesse Holdings, Inc.",Japan,Climate,A,D,9,3,6,Severe
+Erste Group Bank AG,Austria,Climate,A,D,9,3,6,Severe
+"KBC Corporation, Ltd.",Mainland China,Climate,A,D,9,3,6,Severe
+Maisons du Monde SA,France,Climate,A,D,9,3,6,Severe
+Midsona AB,Sweden,Climate,A,D,9,3,6,Severe
+"PT Austindo Nusantara Jaya, Tbk",Indonesia,Forests,A,D,9,3,6,Severe
+Shin Kong Financial Holding,"Taiwan, China",Climate,A,D,9,3,6,Severe
+Sinyi Realty Inc.,"Taiwan, China",Climate,A,D,9,3,6,Severe
+About You,Germany,Climate,A-,D,8,3,5,Severe
+Anglo American,United Kingdom,Climate,A-,D,8,3,5,Severe
+BERRY CORP,United States of America,Climate,A-,D,8,3,5,Severe
+Companhia Brasileira de Alumínio,Brazil,Water,A-,D,8,3,5,Severe
+Fiskars Corporation,Finland,Climate,A-,D,8,3,5,Severe
+Ingka Holding B.V.,Netherlands,Climate,A-,D,8,3,5,Severe
+Kongsberg Gruppen ASA,Norway,Climate,A-,D,8,3,5,Severe
+Lassila & Tikanoja,Finland,Climate,A-,D,8,3,5,Severe
+Mercedes-Benz Group AG,Germany,Water,A-,D,8,3,5,Severe
+Naturgy Energy Group SA,Spain,Water,A-,D,8,3,5,Severe
+Newmont Corporation,United States of America,Climate,A-,D,8,3,5,Severe
+Newmont Corporation,United States of America,Water,A-,D,8,3,5,Severe
+Norske Skog ASA,Norway,Climate,A-,D,8,3,5,Severe
+Olam Group Ltd,Singapore,Forests,A-,D,8,3,5,Severe
+Ontex Group NV,Belgium,Forests,A-,D,8,3,5,Severe
+PSP Swiss Property AG,Switzerland,Climate,A-,D,8,3,5,Severe
+"PepsiCo, Inc.",United States of America,Climate,A-,D,8,3,5,Severe
+S-TECH CORP,"Taiwan, China",Climate,A-,D,8,3,5,Severe
+Scatec ASA,Norway,Climate,A-,D,8,3,5,Severe
+"Shanghai HIUV New Materials Co.,Ltd",Mainland China,Climate,B,D-,7,2,5,Severe
+Suez SA,France,Water,A-,D,8,3,5,Severe
+Telenor Group,Norway,Climate,A-,D,8,3,5,Severe
+The Mosaic Company,United States of America,Climate,A-,D,8,3,5,Severe
+The Mosaic Company,United States of America,Water,A-,D,8,3,5,Severe
+Trivium Packaging B.V,Netherlands,Water,A-,D,8,3,5,Severe
+Walgreens Boots Alliance,United States of America,Climate,A-,D,8,3,5,Severe
+YAO-I FABRIC CO LTD,"Taiwan, China",Climate,B,D-,7,2,5,Severe
+ABA Chemicals Corporation,Mainland China,Climate,B,D,7,3,4,Severe
+ABA Chemicals Corporation,Mainland China,Water,B,D,7,3,4,Severe
+AES Brasil Energia S.A.,Brazil,Climate,B,D,7,3,4,Severe
+AES Brasil Energia S.A.,Brazil,Water,B,D,7,3,4,Severe
+AGASUS S/A,Brazil,Climate,B,D,7,3,4,Severe
+AKOYA BIOSCIENCES INC,United States of America,Climate,B,D,7,3,4,Severe
+ANIKA THERAPEUTICS,United States of America,Climate,B,D,7,3,4,Severe
+ATRIA,Finland,Climate,B,D,7,3,4,Severe
+Adient,United States of America,Climate,B,D,7,3,4,Severe
+Adval Tech Holding AG,Switzerland,Climate,B,D,7,3,4,Severe
+Advance Auto Parts Inc,United States of America,Climate,B,D,7,3,4,Severe
+"Advanced Technology & Materials Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+Aker BP ASA,Norway,Climate,B,D,7,3,4,Severe
+Alpla Holding GmbH,Austria,Climate,B,D,7,3,4,Severe
+Altman Solon,United States of America,Climate,B,D,7,3,4,Severe
+Anglo American,United Kingdom,Water,B,D,7,3,4,Severe
+Archer Ltd,Bermuda,Climate,B,D,7,3,4,Severe
+Arendals Fossekompani ASA,Norway,Climate,B,D,7,3,4,Severe
+Arvida Group Limited,New Zealand,Climate,B,D,7,3,4,Severe
+Ashtead Technology Holdings Plc,United Kingdom,Climate,B,D,7,3,4,Severe
+Aspire Bakeries LLC,United States of America,Climate,B,D,7,3,4,Severe
+Atomix Inc.,United States of America,Climate,B,D,7,3,4,Severe
+Auction Technology Group,United Kingdom,Climate,B,D,7,3,4,Severe
+AvalonBay Communities,United States of America,Climate,B,D,7,3,4,Severe
+Avnet Inc.,United States of America,Climate,B,D,7,3,4,Severe
+BAE Systems,United Kingdom,Climate,B,D,7,3,4,Severe
+BERRY CORP,United States of America,Water,B,D,7,3,4,Severe
+BHP,Australia,Climate,B,D,7,3,4,Severe
+BRIGHTGENE BIO-MEDICAL TECHNOLOGY C,Mainland China,Climate,B,D,7,3,4,Severe
+Barloworld,South Africa,Climate,B,D,7,3,4,Severe
+Barloworld,South Africa,Water,B,D,7,3,4,Severe
+Basware Oy,Finland,Climate,B,D,7,3,4,Severe
+Bendigo and Adelaide Bank,Australia,Climate,B,D,7,3,4,Severe
+Britvic,United Kingdom,Climate,B,D,7,3,4,Severe
+Britvic,United Kingdom,Forests,B,D,7,3,4,Severe
+Britvic,United Kingdom,Water,B,D,7,3,4,Severe
+CCP CONTACT PROBES,"Taiwan, China",Climate,B,D,7,3,4,Severe
+CHING FENG HOME FASHIONS CO LTD,"Taiwan, China",Climate,B,D,7,3,4,Severe
+CIMC Enric Holdings Limited,"Hong Kong, China",Climate,B,D,7,3,4,Severe
+"CSPC Innovation Pharmaceutical Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Cachet Pharmaceutical Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+Caesars Entertainment,United States of America,Climate,B,D,7,3,4,Severe
+Caesars Entertainment,United States of America,Water,B,D,7,3,4,Severe
+Cameco Corporation,Canada,Climate,B,D,7,3,4,Severe
+Canvest Environmental Protection Group Company Limited,"Hong Kong, China",Climate,B,D,7,3,4,Severe
+"Catalent, Inc.",United States of America,Climate,B,D,7,3,4,Severe
+Centamin plc,Jersey,Climate,B,D,7,3,4,Severe
+Central Pattana Pub Co Ltd,Thailand,Climate,B,D,7,3,4,Severe
+Central Pattana Pub Co Ltd,Thailand,Water,B,D,7,3,4,Severe
+Chilled & Frozen Logistics Holdings Co.,Japan,Climate,B,D,7,3,4,Severe
+China Telecom,Mainland China,Climate,B,D,7,3,4,Severe
+Chinyang Holdings Corporation,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Chroma Ate Inc.,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Clearwater Paper,United States of America,Climate,B,D,7,3,4,Severe
+Cleco Corporation,United States of America,Climate,B,D,7,3,4,Severe
+Clorox Company,United States of America,Climate,A,C,9,5,4,Severe
+Co-Tech Development Corporation,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Colbun SA,Chile,Climate,B,D,7,3,4,Severe
+Colbun SA,Chile,Water,B,D,7,3,4,Severe
+Compañia Española de Sistemas Aeronauticos (CESA),Spain,Climate,B,D,7,3,4,Severe
+Cosan Lubrificantes e Especialidades S.A. (Moove),Brazil,Climate,B,D,7,3,4,Severe
+"Cosmos Group Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+D.I.,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+DD Group,Japan,Climate,B,D,7,3,4,Severe
+"Daechang Co., Ltd.",Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Delsole Corporation,Japan,Climate,B,D,7,3,4,Severe
+Deutsche Beteiligungs AG,Germany,Climate,B,D,7,3,4,Severe
+Dipped Products Limited,Sri Lanka,Climate,B,D,7,3,4,Severe
+Dipped Products Limited,Sri Lanka,Water,B,D,7,3,4,Severe
+Direct Line Insurance Group,United Kingdom,Climate,B,D,7,3,4,Severe
+Dril-Quip Inc,United States of America,Climate,B,D,7,3,4,Severe
+"ECOPRO Co., Ltd",Korea (The Republic of),Water,B,D,7,3,4,Severe
+EUROAPI,France,Climate,B,D,7,3,4,Severe
+EUTELSAT COMMUNICATION,France,Climate,B,D,7,3,4,Severe
+Elekta,Sweden,Climate,B,D,7,3,4,Severe
+Elera Renováveis S.A.,Brazil,Climate,B,D,7,3,4,Severe
+Elos Medtech AB,Sweden,Climate,B,D,7,3,4,Severe
+Emerald Resources NL,Australia,Climate,B,D,7,3,4,Severe
+Emerging Display Technologies Corp.,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Empresas COPEC S.A.,Chile,Climate,B,D,7,3,4,Severe
+Enauta Participações S/A,Brazil,Climate,B,D,7,3,4,Severe
+Enauta Participações S/A,Brazil,Water,B,D,7,3,4,Severe
+EnerSys,United States of America,Water,B,D,7,3,4,Severe
+Enigmo Inc.,Japan,Climate,B,D,7,3,4,Severe
+Epoch Chemtronics Corp.,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Equity Residential,United States of America,Climate,B,D,7,3,4,Severe
+"Essex Property Trust, Inc.",United States of America,Climate,B,D,7,3,4,Severe
+Eurazeo,France,Climate,B,D,7,3,4,Severe
+Europris,Norway,Climate,B,D,7,3,4,Severe
+FUJI SOFT INCORPORATED,Japan,Climate,B,D,7,3,4,Severe
+Ferreycorp S.A.A.,Peru,Climate,B,D,7,3,4,Severe
+Flex LNG Ltd,Bermuda,Climate,B,D,7,3,4,Severe
+Fonterra Co-operative Group,New Zealand,Water,B,D,7,3,4,Severe
+Ford Motor Company,United States of America,Climate,A,C,9,5,4,Severe
+GS Global Corp.,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Genus,United Kingdom,Climate,B,D,7,3,4,Severe
+Goodman Property Trust,New Zealand,Climate,B,D,7,3,4,Severe
+Greenalia S.A.,Spain,Climate,B,D,7,3,4,Severe
+"Group Up Industrial Co., Ltd.","Taiwan, China",Climate,B,D,7,3,4,Severe
+"H.I.S.Co.,Ltd.",Japan,Climate,B,D,7,3,4,Severe
+HannsTouch Holdings Company,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Headlam Group,United Kingdom,Climate,B,D,7,3,4,Severe
+Hess Corporation,United States of America,Climate,B,D,7,3,4,Severe
+"Hotel Lotte co., LTD",Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"Hotron Precision Electronic(SUZHOU)CO.,LTD",Mainland China,Climate,B,D,7,3,4,Severe
+Hudson Pacific Properties,United States of America,Climate,B,D,7,3,4,Severe
+Hulamin Operations PTY LTD,South Africa,Climate,B,D,7,3,4,Severe
+Hulamin Operations PTY LTD,South Africa,Water,B,D,7,3,4,Severe
+"Hunan Haili Chemical Industry Co., Ltd",Mainland China,Climate,B,D,7,3,4,Severe
+IGO Ltd,Australia,Climate,B,D,7,3,4,Severe
+IKK Holdings Inc.,Japan,Climate,B,D,7,3,4,Severe
+INDIE SEMICONDUCTOR A,United States of America,Climate,B,D,7,3,4,Severe
+Ingentec Corporation,"Taiwan, China",Water,B,D,7,3,4,Severe
+Intrum AB,Sweden,Climate,B,D,7,3,4,Severe
+"Iwatsu Electric, Co., Ltd.",Japan,Climate,B,D,7,3,4,Severe
+Japan Logistics Fund Inc,Japan,Climate,B,D,7,3,4,Severe
+"Jiangsu Flag Chemical Industry Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Jiangyin Electrical Alloy Co.,Ltd",Mainland China,Climate,B,D,7,3,4,Severe
+"Jiangyin Electrical Alloy Co.,Ltd",Mainland China,Water,B,D,7,3,4,Severe
+"Joint Stock Company ""Uzbek Metallurgical Plant"" (""JSC UZMK"")",Uzbekistan,Climate,B,D,7,3,4,Severe
+KAIFA TECHNOLOGY,Mainland China,Climate,B,D,7,3,4,Severe
+KAIFA TECHNOLOGY,Mainland China,Water,B,D,7,3,4,Severe
+KAORI HEAT TREATMENT,"Taiwan, China",Climate,B,D,7,3,4,Severe
+KASAI KOGYO CO. LTD.,Japan,Climate,B,D,7,3,4,Severe
+KEYSTONE ELECTRICAL (ZHEJIANG),Mainland China,Climate,B,D,7,3,4,Severe
+"KX Hitech Co., Ltd.",Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Kapsch TrafficCom AG,Austria,Climate,B,D,7,3,4,Severe
+"Ken Holding Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+Keyera Corp.,Canada,Climate,B,D,7,3,4,Severe
+Keywords International Ltd,Ireland,Climate,B,D,7,3,4,Severe
+Kinnevik AB,Sweden,Climate,B,D,7,3,4,Severe
+Kohinoor Mills Limited,Pakistan,Climate,B,D,7,3,4,Severe
+Kohinoor Mills Limited,Pakistan,Water,B,D,7,3,4,Severe
+Kumba Iron Ore,South Africa,Climate,B,D,7,3,4,Severe
+Kumba Iron Ore,South Africa,Water,B,D,7,3,4,Severe
+"Kunimine Industries Co., Ltd.",Japan,Climate,B,D,7,3,4,Severe
+Leader Electronics Inc.,"Taiwan, China",Water,B,D,7,3,4,Severe
+"Lianhe Aigen Pharma Co.,Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Lianhe Chemical Technology Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+Lindab AB,Sweden,Climate,B,D,7,3,4,Severe
+Local Bounti,United States of America,Climate,B,D,7,3,4,Severe
+MR. COOPER GROUP INC.,United States of America,Climate,B,D,7,3,4,Severe
+MTU Aero Engines AG,Germany,Climate,B,D,7,3,4,Severe
+MULTIBAX PUBLIC COMPANY LIMITED,Thailand,Climate,B,D,7,3,4,Severe
+Magnachip Semiconductor,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Mainfreight,New Zealand,Climate,B,D,7,3,4,Severe
+Maisons du Monde SA,France,Forests,B,D,7,3,4,Severe
+Marathon Petroleum,United States of America,Water,B,D,7,3,4,Severe
+"Mercari, Inc.",Japan,Climate,B,D,7,3,4,Severe
+Metcash,Australia,Climate,B,D,7,3,4,Severe
+Midway Holding AB (publ),Sweden,Climate,B,D,7,3,4,Severe
+Minds + Assembly LLC,United States of America,Climate,B,D,7,3,4,Severe
+Mitsubishi UFJ Trust and Banking Corporation,Japan,Climate,B,D,7,3,4,Severe
+Morgan Advanced Materials,United Kingdom,Climate,B,D,7,3,4,Severe
+Mtecauto,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Munters Group Ab,Sweden,Climate,B,D,7,3,4,Severe
+NATIONAL CLEANING CO,Kuwait,Climate,B,D,7,3,4,Severe
+"NIKO SEMICONDUCTOR CO., LTD.","Taiwan, China",Climate,B,D,7,3,4,Severe
+"NIPPON ROAD CO.,LTD., THE",Japan,Climate,B,D,7,3,4,Severe
+"NIPPON SEIKI CO., LTD.",Japan,Climate,B,D,7,3,4,Severe
+NOVA TRANSPORTADORA DO SUDESTE S/A NTS,Brazil,Climate,B,D,7,3,4,Severe
+Nabors Industries Ltd.,United States of America,Climate,B,D,7,3,4,Severe
+"Nan Juen International Co., Ltd","Taiwan, China",Climate,B,D,7,3,4,Severe
+National Australia Bank,Australia,Climate,A,C,9,5,4,Severe
+"Nissin Shoji Co.,Ltd.",Japan,Climate,B,D,7,3,4,Severe
+Norwegian Air Shuttle ASA,Norway,Climate,B,D,7,3,4,Severe
+OCI N.V.,Netherlands,Climate,B,D,7,3,4,Severe
+OCI N.V.,Netherlands,Water,B,D,7,3,4,Severe
+Olam Group Ltd,Singapore,Climate,B,D,7,3,4,Severe
+Olam Group Ltd,Singapore,Water,B,D,7,3,4,Severe
+Orion S.A.,Luxembourg,Water,B,D,7,3,4,Severe
+Orior AG,Switzerland,Climate,B,D,7,3,4,Severe
+Otto Group,Germany,Climate,B,D,7,3,4,Severe
+"PT Austindo Nusantara Jaya, Tbk",Indonesia,Climate,B,D,7,3,4,Severe
+"PT Austindo Nusantara Jaya, Tbk",Indonesia,Water,B,D,7,3,4,Severe
+PagSeguro Digital Ltd,Brazil,Climate,B,D,7,3,4,Severe
+"PepsiCo, Inc.",United States of America,Forests,B,D,7,3,4,Severe
+"PepsiCo, Inc.",United States of America,Water,B,D,7,3,4,Severe
+Pet Star,Mexico,Climate,B,D,7,3,4,Severe
+Philip Morris International Inc.,Switzerland,Climate,A,C,9,5,4,Severe
+Philip Morris International Inc.,Switzerland,Forests,A,C,9,5,4,Severe
+Pierre & Vacances Center Parcs Group,France,Climate,B,D,7,3,4,Severe
+Pierre & Vacances Center Parcs Group,France,Water,B,D,7,3,4,Severe
+Property For Industry,New Zealand,Climate,B,D,7,3,4,Severe
+QinetiQ Group,United Kingdom,Climate,B,D,7,3,4,Severe
+RENEWI PLC,United Kingdom,Climate,B,D,7,3,4,Severe
+Redrow PLC,United Kingdom,Climate,B,D,7,3,4,Severe
+Redrow PLC,United Kingdom,Forests,B,D,7,3,4,Severe
+Repsol,Spain,Climate,B,D,7,3,4,Severe
+Repsol,Spain,Water,B,D,7,3,4,Severe
+RiTdisplay Corporation,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Robertet SA,France,Water,B,D,7,3,4,Severe
+SANG-A FRONTEC CO LTD,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+SANOFI,France,Water,B,D,7,3,4,Severe
+SBM Offshore,Netherlands,Climate,B,D,7,3,4,Severe
+SEGYUNG HITECH,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"SEHEUNG CO., LTD.",Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"SEOWON INTECH CO.,LTD.",Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"SHANGHAI XINPENG METAL PRODUCTS CO., LTD.",Mainland China,Climate,B,D,7,3,4,Severe
+SHENZHEN JAME TECHNOLOGY CORP. LTD.,Mainland China,Climate,B,D,7,3,4,Severe
+SHINWHA INTERTEK CORP.,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+SINO-OCEAN GROUP HOLDING LIMITED,Mainland China,Climate,B,D,7,3,4,Severe
+SITRONIX TECHNOLOGY CORP,"Taiwan, China",Climate,B,D,7,3,4,Severe
+SK Bioscience Co Ltd,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"SK Networks Co., Ltd.",Korea (The Republic of),Water,B,D,7,3,4,Severe
+SKEENA RESOURCES,Canada,Climate,B,D,7,3,4,Severe
+SPG,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+STI CO.LTD,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+SURMODICS,United States of America,Climate,B,D,7,3,4,Severe
+SUZHOU NEW DISTRICT FENGQIAO SANYUAN PACKAGING,Mainland China,Climate,B,D,7,3,4,Severe
+SWEDENCARE,Sweden,Climate,B,D,7,3,4,Severe
+Samwha Capacitor Co Ltd,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Schibsted ASA,Norway,Climate,B,D,7,3,4,Severe
+Schneider Electric,France,Water,B,D,7,3,4,Severe
+"Shandong Weifang Rainbow Chemical Co., Ltd.",Mainland China,Water,B,D,7,3,4,Severe
+"Shanghai Ailu Package Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Shanghai Hajime Advanced Material Technology Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Shanghai Zhongzhou Special Alloy Materials Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+Shanxi Meijin Energy Co Ltd,Mainland China,Climate,B,D,7,3,4,Severe
+Shenglan Technology Co. Ltd.,Mainland China,Climate,B,D,7,3,4,Severe
+Shenzhen Prince New Materials,Mainland China,Climate,B,D,7,3,4,Severe
+"Shenzhen Skyworth Digital Technology Co., Ltd",Mainland China,Climate,B,D,7,3,4,Severe
+Silitech Technology Corporation,"Taiwan, China",Climate,B,D,7,3,4,Severe
+Soho China Ltd.,Cayman Islands,Climate,B,D,7,3,4,Severe
+Solvay SA,Belgium,Water,B,D,7,3,4,Severe
+SpareBank 1 Østlandet,Norway,Climate,B,D,7,3,4,Severe
+Statkraft AS,Norway,Climate,B,D,7,3,4,Severe
+Statkraft AS,Norway,Water,B,D,7,3,4,Severe
+Stericycle Inc.,United States of America,Climate,B,D,7,3,4,Severe
+Suez SA,France,Climate,B,D,7,3,4,Severe
+"Sumitomo Electric Industries, Ltd.",Japan,Climate,B,D,7,3,4,Severe
+"Sunfar Computer CO., LTD","Taiwan, China",Climate,B,D,7,3,4,Severe
+"Suzhou Jin Hong Shun Auto Parts Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Swancor Holding Co., Ltd.","Taiwan, China",Climate,B,D,7,3,4,Severe
+TAITIEN,"Taiwan, China",Climate,B,D,7,3,4,Severe
+TELECOM ITALIA SPA,Italy,Climate,B,D,7,3,4,Severe
+TEN SQUARE GAMES SA,Poland,Climate,B,D,7,3,4,Severe
+TIANJIN JINRONG TIANYU PRECISION MACHINERY INC.,Mainland China,Climate,B,D,7,3,4,Severe
+TRITAX EUROBOX PLC,United Kingdom,Climate,B,D,7,3,4,Severe
+Tai Ping Carpets International Limited,"Hong Kong, China",Climate,B,D,7,3,4,Severe
+"Taiwan Chinsan Electronics Industrial Co., Ltd.","Taiwan, China",Climate,B,D,7,3,4,Severe
+TalkTalk Telecom Group,United Kingdom,Climate,B,D,7,3,4,Severe
+Tecnicas Reunidas,Spain,Climate,A,C,9,5,4,Severe
+Tenaris S.A.,Luxembourg,Climate,B,D,7,3,4,Severe
+Tennant Company,United States of America,Climate,B,D,7,3,4,Severe
+Terna Energy S.A,Greece,Climate,B,D,7,3,4,Severe
+Terna Energy S.A,Greece,Water,B,D,7,3,4,Severe
+Ternium SA,Luxembourg,Water,B,D,7,3,4,Severe
+Thaiplaspac,Thailand,Climate,B,D,7,3,4,Severe
+The Hershey Company,United States of America,Climate,B,D,7,3,4,Severe
+The Hershey Company,United States of America,Forests,B,D,7,3,4,Severe
+The Hershey Company,United States of America,Water,B,D,7,3,4,Severe
+Thrace Group,Greece,Climate,B,D,7,3,4,Severe
+Tobii,Sweden,Climate,B,D,7,3,4,Severe
+Tokmanni,Finland,Climate,B,D,7,3,4,Severe
+Top Glove Corporation Bhd,Malaysia,Climate,B,D,7,3,4,Severe
+Tourmaline Oil Corp,Canada,Climate,B,D,7,3,4,Severe
+Triple Flag Precious Metals Corp.,Canada,Climate,B,D,7,3,4,Severe
+Unilever plc,United Kingdom,Forests,A,C,9,5,4,Severe
+Unilever plc,United Kingdom,Water,A,C,9,5,4,Severe
+Union Materials Corp,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+"United Recommend International Co., Ltd.","Taiwan, China",Climate,B,D,7,3,4,Severe
+VIZIO INC,United States of America,Climate,B,D,7,3,4,Severe
+Ventas Inc,United States of America,Climate,B,D,7,3,4,Severe
+VisEra Technologies Company Ltd.,"Taiwan, China",Climate,B,D,7,3,4,Severe
+VisEra Technologies Company Ltd.,"Taiwan, China",Water,B,D,7,3,4,Severe
+Vital Healthcare Property Trust,New Zealand,Climate,B,D,7,3,4,Severe
+Vivendi SE,France,Climate,B,D,7,3,4,Severe
+Vornado Realty Trust,United States of America,Climate,B,D,7,3,4,Severe
+Vornado Realty Trust,United States of America,Water,B,D,7,3,4,Severe
+Vår Energi ASA,Norway,Climate,B,D,7,3,4,Severe
+Vår Energi ASA,Norway,Water,B,D,7,3,4,Severe
+WOOSU AMS CO. LTD,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Wal Mart de Mexico,Mexico,Climate,B,D,7,3,4,Severe
+Wal Mart de Mexico,Mexico,Water,B,D,7,3,4,Severe
+Wincanton plc,United Kingdom,Climate,B,D,7,3,4,Severe
+Windstream Corporation,United States of America,Climate,B,D,7,3,4,Severe
+Workspace Group,United Kingdom,Climate,B,D,7,3,4,Severe
+X5 Retail Group NV,Netherlands,Climate,B,D,7,3,4,Severe
+"Xi'An Global Printing Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+YEST,Korea (The Republic of),Climate,B,D,7,3,4,Severe
+Yara International ASA,Norway,Water,B,D,7,3,4,Severe
+ZERO CARBON LOGISTICS S/A,Brazil,Climate,B,D,7,3,4,Severe
+"ZHEJIANG FORE MACHINERY & ELECTRONIC CO., LTD.",Mainland China,Climate,B,D,7,3,4,Severe
+"Zhejiang Xianju Pharmaceutical Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Zhejiang Xinhua Chemical Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"Zhejiang Yongtai Technology Co.,Ltd",Mainland China,Climate,B,D,7,3,4,Severe
+"Zhejiang ZEEKR Intelligent Technology Co., Ltd.",Mainland China,Climate,B,D,7,3,4,Severe
+"ikuyo Co.,Ltd.",Japan,Climate,B,D,7,3,4,Severe
+Össur hf.,Iceland,Climate,B,D,7,3,4,Severe
+AB Ignitis grupė,Lithuania,Water,B-,D,6,3,3,Severe
+Adient,United States of America,Water,B-,D,6,3,3,Severe
+"BESTERRA CO.,LTD",Japan,Climate,B-,D,6,3,3,Severe
+"Boiln Plastics Co.,Ltd.",Mainland China,Water,B-,D,6,3,3,Severe
+CHENMING ELECTRONIC TECH. CORP.,"Taiwan, China",Climate,B-,D,6,3,3,Severe
+CHUO SPRING CO. LTD.,Japan,Climate,B-,D,6,3,3,Severe
+Centamin plc,Jersey,Water,B-,D,6,3,3,Severe
+Champion Iron Limited,Australia,Water,B-,D,6,3,3,Severe
+Chengdu Galaxy Magnets Co Ltd,Mainland China,Water,B-,D,6,3,3,Severe
+Chroma Ate Inc.,"Taiwan, China",Water,B-,D,6,3,3,Severe
+Colombina S.A.,Colombia,Climate,B-,D,6,3,3,Severe
+Decathlon SA,France,Water,B-,D,6,3,3,Severe
+"Dick's Sporting Goods, Inc.",United States of America,Climate,B-,D,6,3,3,Severe
+EUROAPI,France,Water,B-,D,6,3,3,Severe
+Enbridge Inc.,Canada,Climate,A-,C,8,5,3,Severe
+Eversource Energy,United States of America,Water,B-,D,6,3,3,Severe
+FORTESCUE LTD,Australia,Water,B-,D,6,3,3,Severe
+Ferreycorp S.A.A.,Peru,Water,B-,D,6,3,3,Severe
+Ford Motor Company,United States of America,Water,A-,C,8,5,3,Severe
+GUNUNG RAJA PAKSI TBK PT,Indonesia,Climate,B-,D,6,3,3,Severe
+Guangzhou Kingmed Diagnostics Group Co Ltd,Mainland China,Water,B-,D,6,3,3,Severe
+Gurit Holding AG,Switzerland,Climate,B-,D,6,3,3,Severe
+"H-ONE CO., LTD.",Japan,Climate,B-,D,6,3,3,Severe
+"Hubei WanRun New Energy Technology Co., Ltd.",Mainland China,Climate,B-,D,6,3,3,Severe
+"Hunan Haili Chemical Industry Co., Ltd",Mainland China,Water,B-,D,6,3,3,Severe
+JIANGSU FEILIKS INTERNATIONAL LOGISTICS INC,Mainland China,Water,B-,D,6,3,3,Severe
+JM AB,Sweden,Climate,B-,D,6,3,3,Severe
+Jastrzebska Spolka Weglowa SA (JSW),Poland,Water,B-,D,6,3,3,Severe
+Kanefusa Corporation,Japan,Climate,B-,D,6,3,3,Severe
+Kenda Rubber Industrial Co Ltd,"Taiwan, China",Water,B-,D,6,3,3,Severe
+Knowles,United States of America,Water,B-,D,6,3,3,Severe
+Kruk SA,Poland,Climate,B-,D,6,3,3,Severe
+LEONI AG,Germany,Water,B-,D,6,3,3,Severe
+Levi Strauss & Co.,United States of America,Climate,A-,C,8,5,3,Severe
+MAXEON SOLAR TECH,Singapore,Climate,B-,D,6,3,3,Severe
+MAXEON SOLAR TECH,Singapore,Water,B-,D,6,3,3,Severe
+Molibdenos y Metales S.A.,Chile,Water,B-,D,6,3,3,Severe
+Murray & Roberts Holdings Limited,South Africa,Water,B-,D,6,3,3,Severe
+NIKE Inc.,United States of America,Climate,A-,C,8,5,3,Severe
+NISHIKAWA RUBBER CO.LTD,Japan,Water,B-,D,6,3,3,Severe
+"NS TOOL CO.,LTD.",Japan,Climate,B-,D,6,3,3,Severe
+"Nagatanienholdings Co.,Ltd.",Japan,Climate,B-,D,6,3,3,Severe
+Navitas Semiconductor Corporation,United States of America,Climate,B-,D,6,3,3,Severe
+Nordex SE,Germany,Water,B-,D,6,3,3,Severe
+Nutrichem Company Limited,Mainland China,Water,B-,D,6,3,3,Severe
+Orano,France,Water,B-,D,6,3,3,Severe
+Orkla ASA,Norway,Water,A-,C,8,5,3,Severe
+Philip Morris International Inc.,Switzerland,Water,A-,C,8,5,3,Severe
+Public Storage,United States of America,Water,B-,D,6,3,3,Severe
+Robertet SA,France,Climate,B-,D,6,3,3,Severe
+S&P Global,United States of America,Climate,A-,C,8,5,3,Severe
+SHENZHEN CDL PRECISION TECHNOLOGY,Viet Nam,Water,B-,D,6,3,3,Severe
+SK ecoplant,Korea (The Republic of),Water,B-,D,6,3,3,Severe
+"Salesforce, Inc.",United States of America,Climate,A-,C,8,5,3,Severe
+Shenzhen Envicool Technology Co. Ltd,Mainland China,Climate,B-,D,6,3,3,Severe
+Shenzhen Honor Electronic,Mainland China,Water,B-,D,6,3,3,Severe
+Sieyuan Electric,Mainland China,Water,B-,D,6,3,3,Severe
+Sysco Corporation,United States of America,Climate,B-,D,6,3,3,Severe
+TELECOM ITALIA SPA,Italy,Water,B-,D,6,3,3,Severe
+THAI RUBBER LATEX GROUP PUBLIC COMPANY LTD,Thailand,Water,B-,D,6,3,3,Severe
+Taiho Kogyo Co Ltd,Japan,Water,B-,D,6,3,3,Severe
+Tourmaline Oil Corp,Canada,Water,B-,D,6,3,3,Severe
+Vectura Group,United Kingdom,Climate,B-,D,6,3,3,Severe
+Wanxiang Qianchao Co Ltd,Mainland China,Water,B-,D,6,3,3,Severe
+Xianhe Co Ltd,Mainland China,Climate,B-,D,6,3,3,Severe
+"Zhejiang Xianju Pharmaceutical Co., Ltd.",Mainland China,Water,B-,D,6,3,3,Severe
+ADP (Aeroports de Paris),France,Climate,A,B,9,7,2,Moderate
+ADVANCED DRAINAGE SYSTEMS INC,United States of America,Water,C,D,5,3,2,Moderate
+AEON REIT Investment Corporation,Japan,Climate,C,D,5,3,2,Moderate
+AGILITI,United States of America,Climate,C,D,5,3,2,Moderate
+"AIRTECH JAPAN,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+AIXTRON SE,Germany,Water,C,D,5,3,2,Moderate
+AKFEN HOLDING ANONIM SIRKETI,Türkiye,Climate,B,C,7,5,2,Moderate
+ALAMO GROUP,United States of America,Climate,C,D,5,3,2,Moderate
+ALAMO GROUP,United States of America,Water,C,D,5,3,2,Moderate
+ALINCO INCORPORATED,Japan,Climate,C,D,5,3,2,Moderate
+ALPHA CORPORATION,Japan,Water,C,D,5,3,2,Moderate
+ALRO,Romania,Water,B,C,7,5,2,Moderate
+ALTUS POWER A,United States of America,Climate,C,D,5,3,2,Moderate
+AMERICAN STATES WATER CO,United States of America,Climate,B,C,7,5,2,Moderate
+AMPACS Corporation,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+APERAM,Luxembourg,Climate,B,C,7,5,2,Moderate
+"ASE Technology Holding Co., Ltd.","Taiwan, China",Climate,A,B,9,7,2,Moderate
+ASKA CORPORATION,Japan,Climate,C,D,5,3,2,Moderate
+ASOS,United Kingdom,Climate,C,D,5,3,2,Moderate
+ASPEN AEROGELS,United States of America,Water,C,D,5,3,2,Moderate
+ASTEC DO BRASIL FABRICACAO DE EQUIPAMENTOS LTDA,Brazil,Water,C,D,5,3,2,Moderate
+AUCNET INC.,Japan,Water,C,D,5,3,2,Moderate
+Adesso SE,Germany,Water,C,D,5,3,2,Moderate
+Adient,United States of America,Forests,C,D,5,3,2,Moderate
+Agilent Technologies Inc.,United States of America,Climate,C,D,5,3,2,Moderate
+"Air Products & Chemicals, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+"Air Products & Chemicals, Inc.",United States of America,Water,B,C,7,5,2,Moderate
+Airbnb,United States of America,Climate,B,C,7,5,2,Moderate
+Albaad Massuot Yitzhak Ltd,Israel,Water,C,D,5,3,2,Moderate
+Aldar Properties,United Arab Emirates,Climate,C,D,5,3,2,Moderate
+Allgeier SE,Germany,Climate,C,D,5,3,2,Moderate
+"Alltop Technology Co., Ltd.","Taiwan, China",Water,C,D,5,3,2,Moderate
+"Alphabet, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Amadeus FiRe AG,Germany,Climate,C,D,5,3,2,Moderate
+Ambev S.A,Brazil,Climate,B,C,7,5,2,Moderate
+Ambev S.A,Brazil,Water,C,D,5,3,2,Moderate
+American Express,United States of America,Climate,B,C,7,5,2,Moderate
+American Family Insurance,United States of America,Climate,C,D,5,3,2,Moderate
+"Anhui Heli Co.,Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+Annington Ltd,United Kingdom,Climate,C,D,5,3,2,Moderate
+"Aoi Electronics Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Apical Group Ltd,Malaysia,Climate,C,D,5,3,2,Moderate
+Aptiv,United States of America,Climate,A,B,9,7,2,Moderate
+Aramark Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Archer Daniels Midland,United States of America,Climate,B,C,7,5,2,Moderate
+Argosy Research Inc.,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+Arla Foods amba,Denmark,Climate,C,D,5,3,2,Moderate
+Arla Foods amba,Denmark,Forests,C,D,5,3,2,Moderate
+Assura Plc,United Kingdom,Climate,C,D,5,3,2,Moderate
+Assura Plc,United Kingdom,Water,C,D,5,3,2,Moderate
+Aumann Ag,Germany,Climate,C,D,5,3,2,Moderate
+"Autodesk, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Axel Springer SE,Germany,Forests,C,D,5,3,2,Moderate
+B&M European Value Retail SA,Luxembourg,Climate,B,C,7,5,2,Moderate
+BADGER METER,United States of America,Climate,C,D,5,3,2,Moderate
+BAE Systems,United Kingdom,Water,C,D,5,3,2,Moderate
+BANCO INTER SA-PR,Brazil,Climate,C,D,5,3,2,Moderate
+BARNES GROUP INC,United States of America,Climate,B,C,7,5,2,Moderate
+BAWAG Group AG,Austria,Climate,C,D,5,3,2,Moderate
+BENCHMARK HOLDINGS PLC,United Kingdom,Climate,C,D,5,3,2,Moderate
+"BENDA SUNKWANG IND.CO.,LTD.",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"BH Co., Ltd",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"BH Co., Ltd",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+BLACKBAUD INC.,United States of America,Climate,C,D,5,3,2,Moderate
+BOC Aviation Limited,Singapore,Climate,C,D,5,3,2,Moderate
+BORÇELİK ÇELİK SANAYİİ TİCARET A.Ş.,Türkiye,Climate,A,B,9,7,2,Moderate
+BRACELL SP CELULOSE LTDA,Brazil,Climate,B,C,7,5,2,Moderate
+BRACELL SP CELULOSE LTDA,Brazil,Water,B,C,7,5,2,Moderate
+Baikowski,France,Climate,C,D,5,3,2,Moderate
+Banco do Nordeste do Brasil S.A.,Brazil,Climate,C,D,5,3,2,Moderate
+Bausch & Lomb Incorporated,United States of America,Climate,C,D,5,3,2,Moderate
+Bechtle AG,Germany,Climate,C,D,5,3,2,Moderate
+"Blue Pacific Flavors, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+"Boiln Plastics Co.,Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+Boralex Inc,Canada,Climate,B,C,7,5,2,Moderate
+Burlington Stores Inc,United States of America,Water,C,D,5,3,2,Moderate
+CA Immobilien Anlagen AG,Austria,Climate,C,D,5,3,2,Moderate
+CANACOL ENERGY LTD.,Colombia,Climate,B,C,7,5,2,Moderate
+CANADIAN SOLAR,Canada,Climate,B,C,7,5,2,Moderate
+CAPREIT,Canada,Climate,C,D,5,3,2,Moderate
+CASS INFORMATION SYSTEMS,United States of America,Climate,C,D,5,3,2,Moderate
+"CHANG TYPE INDUSTRIAL CO., LTD.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+"CHANG TYPE INDUSTRIAL CO., LTD.","Taiwan, China",Water,C,D,5,3,2,Moderate
+"CHENG SHIN RUBBER INDUSTRY CO., LTD","Taiwan, China",Climate,B,C,7,5,2,Moderate
+CHENMING ELECTRONIC TECH. CORP.,"Taiwan, China",Water,C,D,5,3,2,Moderate
+"CHIU TING MACHINERY CO., LTD.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+CHUO SPRING CO. LTD.,Japan,Water,C,D,5,3,2,Moderate
+"CIMC Safeway Technologies Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+CINCINNATI BELL INC,United States of America,Climate,C,D,5,3,2,Moderate
+CK Infrastructure Holdings,"Hong Kong, China",Climate,B,C,7,5,2,Moderate
+CLINIGEN GROUP PLC,United Kingdom,Climate,B,C,7,5,2,Moderate
+CONSOL Energy Inc,United States of America,Water,C,D,5,3,2,Moderate
+"COSCO Shipping Logistics (Chongqing) Co., Ltd.",Mainland China,Climate,B,C,7,5,2,Moderate
+COUCHBASE INC,United States of America,Climate,B,C,7,5,2,Moderate
+Caerus PikCo S.à r.l.,Luxembourg,Climate,C,D,5,3,2,Moderate
+Caleres Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Camden Property Trust,United States of America,Climate,C,D,5,3,2,Moderate
+Camden Property Trust,United States of America,Water,C,D,5,3,2,Moderate
+Canadian Pacific Kansas City Limited,Canada,Climate,B,C,7,5,2,Moderate
+"Canadian Tire Corporation, Limited",Canada,Climate,C,D,5,3,2,Moderate
+Canary Wharf Group Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Capricorn Energy Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Caramuru Alimentos SA,Brazil,Climate,C,D,5,3,2,Moderate
+"Career Technology MFG Co., Ltd.","Taiwan, China",Water,C,D,5,3,2,Moderate
+Cargill,United States of America,Climate,B,C,7,5,2,Moderate
+Cargill,United States of America,Forests,B,C,7,5,2,Moderate
+Cargill,United States of America,Water,B,C,7,5,2,Moderate
+Carnival Corporation,United States of America,Water,C,D,5,3,2,Moderate
+Carrier Global Corp,United States of America,Climate,B,C,7,5,2,Moderate
+"Catalent, Inc.",United States of America,Water,B,C,7,5,2,Moderate
+Cawachi Ltd,Japan,Climate,C,D,5,3,2,Moderate
+Central Asia Metals plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Centre Testing International Group Co Ltd,Mainland China,Climate,B,C,7,5,2,Moderate
+Champion Iron Limited,Australia,Climate,C,D,5,3,2,Moderate
+"Changzhou Almaden Co., Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Charles River Laboratories International Inc.,United States of America,Water,C,D,5,3,2,Moderate
+Chengdu Galaxy Magnets Co Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+Chilled & Frozen Logistics Holdings Co.,Japan,Water,C,D,5,3,2,Moderate
+China Hongqiao Group Limited,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
+China Industrial Securities International Financial Group Limited,"Hong Kong, China",Climate,B,C,7,5,2,Moderate
+China Lesso Group Holdings Limited,Mainland China,Climate,C,D,5,3,2,Moderate
+China Shenhua Energy,Mainland China,Climate,C,D,5,3,2,Moderate
+China State Construction International Holdings Ltd,"Hong Kong, China",Forests,C,D,5,3,2,Moderate
+China State Construction International Holdings Ltd,"Hong Kong, China",Water,C,D,5,3,2,Moderate
+China Suntien Green Energy Corp Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+"China Wire & Cable Co., Ltd.","Taiwan, China",Water,C,D,5,3,2,Moderate
+"Choice Hotels International, Inc.",United States of America,Water,C,D,5,3,2,Moderate
+Chorus Aviation,Canada,Climate,C,D,5,3,2,Moderate
+Chung-Hsin Electric & Machinery Mfg. Corp,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
+Chung-Hsin Electric & Machinery Mfg. Corp,"Hong Kong, China",Water,C,D,5,3,2,Moderate
+"Citrus Health Group, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Clariane SE,France,Climate,C,D,5,3,2,Moderate
+Clarkson Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Cloetta AB,Sweden,Climate,B,C,7,5,2,Moderate
+Coloplast A/S,Denmark,Climate,B,C,7,5,2,Moderate
+Columbus McKinnon Corporation,United States of America,Climate,C,D,5,3,2,Moderate
+ComfortDelGro Corporation Limited,Singapore,Climate,B,C,7,5,2,Moderate
+CommonSpirit Health,United States of America,Climate,B,C,7,5,2,Moderate
+Comp S.A.,Poland,Climate,B,C,7,5,2,Moderate
+Compagnie Financière Richemont SA,Switzerland,Climate,B,C,7,5,2,Moderate
+Construcciones & Auxiliar de Ferrocarriles,Spain,Forests,C,D,5,3,2,Moderate
+Converge ICT Solutions Inc,Philippines,Climate,B,C,7,5,2,Moderate
+Coretronic Group,"Taiwan, China",Water,A,B,9,7,2,Moderate
+Corp Financiera Colombiana SA,Colombia,Climate,B,C,7,5,2,Moderate
+"Corporación Acciona Energías Renovables, S.A.",Spain,Climate,A,B,9,7,2,Moderate
+Costco Wholesale Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Covestro AG,Germany,Climate,C,D,5,3,2,Moderate
+Cresco,Japan,Climate,C,D,5,3,2,Moderate
+Cury Construtora e Incorporadora S.A.,Brazil,Climate,C,D,5,3,2,Moderate
+"DAEYANG ELECTRIC.Co.,Ltd.",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+DAEYEONG MEXICO SA DE CV,Mexico,Water,C,D,5,3,2,Moderate
+DEVOTEAM,France,Climate,B,C,7,5,2,Moderate
+DGENX CO LTD,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+DIGITAL CHINA GROUP CO LTD,Mainland China,Climate,B,C,7,5,2,Moderate
+DO & CO AG,Austria,Climate,B,C,7,5,2,Moderate
+DR. KAISER DIAMANTWERKZEUGE GmbH & Co. KG,Germany,Climate,B,C,7,5,2,Moderate
+DVS Technology AG,Germany,Water,C,D,5,3,2,Moderate
+Dada Nexus Limited,Mainland China,Climate,C,D,5,3,2,Moderate
+Daewoo E&C,Korea (The Republic of),Climate,A,B,9,7,2,Moderate
+"Dai Nippon Toryo Company,Limited",Japan,Climate,C,D,5,3,2,Moderate
+"Daito Pharmaceutical Co.,Ltd.",Japan,Forests,C,D,5,3,2,Moderate
+Dana,United States of America,Climate,B,C,7,5,2,Moderate
+Dangote Sugar Refinery,Nigeria,Water,B,C,7,5,2,Moderate
+Darling Ingredients Inc,United States of America,Climate,C,D,5,3,2,Moderate
+"Davies Office Refurbishing, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Decathlon SA,France,Forests,C,D,5,3,2,Moderate
+Deckers Outdoor Corp.,United States of America,Water,B,C,7,5,2,Moderate
+Dell Technologies,United States of America,Climate,B,C,7,5,2,Moderate
+Delta Plus Group,France,Climate,C,D,5,3,2,Moderate
+Deutsche Börse AG,Germany,Climate,B,C,7,5,2,Moderate
+Digia Oyj,Finland,Climate,C,D,5,3,2,Moderate
+Diploma Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Docusign,United States of America,Climate,B,C,7,5,2,Moderate
+Domain Holdings Australia Limited,Australia,Climate,C,D,5,3,2,Moderate
+"Dongguan Tarry Electronics Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Dongguan Tarry Electronics Co., Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Dubai Aerospace Enterprise,United Arab Emirates,Climate,C,D,5,3,2,Moderate
+Dustin Group AB,Sweden,Climate,C,D,5,3,2,Moderate
+E2OPEN PARENT HOLDINGS A,United States of America,Climate,C,D,5,3,2,Moderate
+E2OPEN PARENT HOLDINGS A,United States of America,Water,C,D,5,3,2,Moderate
+"EAGLE INDUSTRY CO., LTD.",Japan,Climate,B,C,7,5,2,Moderate
+"ECOPRO Co., Ltd",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+ELECTROLUX PROFESSIONAL AB,Sweden,Climate,B,C,7,5,2,Moderate
+"ELENTEC CO,. LTD.",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+ENDA ENERJI HOLDING ANONIM SIRKETI,Türkiye,Climate,B,C,7,5,2,Moderate
+ENN Natural Gas Co Ltd,Mainland China,Climate,B,C,7,5,2,Moderate
+ENPLAS CORPORATION,Japan,Climate,B,C,7,5,2,Moderate
+ENVIPRO HOLDINGS Inc.,Japan,Climate,B,C,7,5,2,Moderate
+EOPTOLINK TECHNOLOGY INC. LTD,Mainland China,Climate,C,D,5,3,2,Moderate
+EUROFINS SCIENTIFIC SE,France,Climate,C,D,5,3,2,Moderate
+EUTELSAT COMMUNICATION,France,Water,C,D,5,3,2,Moderate
+"EVERLIGHT ELECTRONICS CO., LTD.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+"EVERLIGHT ELECTRONICS CO., LTD.","Taiwan, China",Water,C,D,5,3,2,Moderate
+EVN AG,Austria,Climate,C,D,5,3,2,Moderate
+"EXEO Group, Inc.",Japan,Climate,A,B,9,7,2,Moderate
+Elica,Italy,Water,C,D,5,3,2,Moderate
+Emirates,United Arab Emirates,Climate,C,D,5,3,2,Moderate
+Enel Distribuição São Paulo,Brazil,Climate,B,C,7,5,2,Moderate
+EnerSys,United States of America,Climate,C,D,5,3,2,Moderate
+Engel,Austria,Climate,A,B,9,7,2,Moderate
+Enstar Group,Bermuda,Climate,C,D,5,3,2,Moderate
+Entain,Isle of Man,Water,C,D,5,3,2,Moderate
+"Entire Technology Co., Ltd.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+Episil-Precision Inc.,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+"Essential Utilities, Inc",United States of America,Climate,B,C,7,5,2,Moderate
+"Euglena Co.,Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Euro Packaging UK Ltd,United Kingdom,Climate,B,C,7,5,2,Moderate
+Evertop Wire Cable Corporation,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+Extra Space Storage Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Exxaro Resources Ltd,South Africa,Climate,B,C,7,5,2,Moderate
+FIBRA MTY SAPI DE CV,Mexico,Water,C,D,5,3,2,Moderate
+FINE SEMITECH Corp.,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+FORTESCUE LTD,Australia,Climate,B,C,7,5,2,Moderate
+"FOX FACTORY, INC.",United States of America,Climate,C,D,5,3,2,Moderate
+"FREEWON CHINA CO., LTD.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Fabrinet Co., Ltd",Thailand,Water,B,C,7,5,2,Moderate
+Falabella S.A,Chile,Climate,C,D,5,3,2,Moderate
+Fastned B.V.,Netherlands,Climate,C,D,5,3,2,Moderate
+Ferroglobe,United Kingdom,Water,C,D,5,3,2,Moderate
+Fibergate Inc.,Japan,Climate,C,D,5,3,2,Moderate
+"Fine Sinter Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+"Fine Sinter Co., Ltd.",Japan,Water,C,D,5,3,2,Moderate
+Finning Holdings,United Kingdom,Climate,C,D,5,3,2,Moderate
+Fluidra,Spain,Forests,C,D,5,3,2,Moderate
+Fonterra Co-operative Group,New Zealand,Climate,C,D,5,3,2,Moderate
+Fonterra Co-operative Group,New Zealand,Forests,C,D,5,3,2,Moderate
+Foot Locker Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Foot Locker Inc,United States of America,Water,C,D,5,3,2,Moderate
+Formosa Sumco Technology Corporation,"Taiwan, China",Climate,A,B,9,7,2,Moderate
+"Foshan NationStar Optoelectronics Co.,Ltd",Mainland China,Climate,C,D,5,3,2,Moderate
+"GAMBOL PET GROUP CO., LTD.",Mainland China,Forests,C,D,5,3,2,Moderate
+"GAMBOL PET GROUP CO., LTD.",Mainland China,Water,C,D,5,3,2,Moderate
+GENTAŞ GENEL METAL SANAYİ VE TİCARET A.Ş.,Türkiye,Climate,C,D,5,3,2,Moderate
+GENTAŞ GENEL METAL SANAYİ VE TİCARET A.Ş.,Türkiye,Forests,C,D,5,3,2,Moderate
+GEOPARK LTD,Colombia,Climate,C,D,5,3,2,Moderate
+GEOPARK LTD,Colombia,Water,C,D,5,3,2,Moderate
+GLOBAL INDUSTRY CO,United States of America,Water,C,D,5,3,2,Moderate
+GLOBAL STANDARD TECHNOLOGY,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+GMB KOREA CORP,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+GN Store Nord A/S,Denmark,Water,C,D,5,3,2,Moderate
+GOLD ROAD RESOURCES LTD,Australia,Climate,C,D,5,3,2,Moderate
+GOLD ROAD RESOURCES LTD,Australia,Water,C,D,5,3,2,Moderate
+GRAB HOLDINGS A,Singapore,Climate,C,D,5,3,2,Moderate
+GT Capital Holdings Inc,Philippines,Climate,C,D,5,3,2,Moderate
+GUNZE LIMITED,Japan,Climate,B,C,7,5,2,Moderate
+GUOGUANG ELECTRIC,Mainland China,Climate,C,D,5,3,2,Moderate
+GUOGUANG ELECTRIC,Mainland China,Water,C,D,5,3,2,Moderate
+Geberit AG,Switzerland,Water,B,C,7,5,2,Moderate
+Genel Energy plc,United Kingdom,Water,B,C,7,5,2,Moderate
+General Dynamics Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+General Motors Company,United States of America,Climate,B,C,7,5,2,Moderate
+General Motors Company,United States of America,Water,B,C,7,5,2,Moderate
+Genesco Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Gentex Corp.,United States of America,Climate,B,C,7,5,2,Moderate
+Gentherm,United States of America,Climate,C,D,5,3,2,Moderate
+Genus,United Kingdom,Forests,C,D,5,3,2,Moderate
+Genus,United Kingdom,Water,C,D,5,3,2,Moderate
+Georgia Capital,United Kingdom,Climate,C,D,5,3,2,Moderate
+Glanbia PLC,Ireland,Climate,C,D,5,3,2,Moderate
+Global Fashion Group S.A.,Luxembourg,Climate,C,D,5,3,2,Moderate
+Global Mixed-mode Technology Inc.,"Taiwan, China",Water,C,D,5,3,2,Moderate
+Globalworth Real Estate Investments Ltd,Guernsey,Water,C,D,5,3,2,Moderate
+"Good Way Technology Co., Ltd","Taiwan, China",Water,C,D,5,3,2,Moderate
+Granite Real Estate Investment Trust,Canada,Climate,C,D,5,3,2,Moderate
+Granite Real Estate Investment Trust,Canada,Water,C,D,5,3,2,Moderate
+Green Plains Inc.,United States of America,Climate,C,D,5,3,2,Moderate
+Greiner AG,Austria,Water,C,D,5,3,2,Moderate
+Grupo Elecnor,Spain,Climate,A,B,9,7,2,Moderate
+Grupo Ezentis,Spain,Climate,C,D,5,3,2,Moderate
+Grupo Televisa S.A.B,Mexico,Water,C,D,5,3,2,Moderate
+Guangzhou Kingmed Diagnostics Group Co Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+Guidehouse,United States of America,Climate,C,D,5,3,2,Moderate
+Gulf Marine Services,United Arab Emirates,Climate,C,D,5,3,2,Moderate
+"Guun Co.,Ltd",Japan,Climate,B,C,7,5,2,Moderate
+H.B. Fuller,United States of America,Climate,B,C,7,5,2,Moderate
+HANA SEMICONDUCTOR (AYUTTHAYA) COMPANY LIMITED,Thailand,Climate,C,D,5,3,2,Moderate
+HANA SEMICONDUCTOR (AYUTTHAYA) COMPANY LIMITED,Thailand,Water,C,D,5,3,2,Moderate
+"HANJOO LIGHT METAL CO., LTD",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"HANJOO LIGHT METAL CO., LTD",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+"HARADA INDUSTRY CO., LTD.",Japan,Climate,B,C,7,5,2,Moderate
+HARMONY ELECTRONICS,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+HOWA MACHINERY,Japan,Water,C,D,5,3,2,Moderate
+HUGO BOSS AG,Germany,Climate,B,C,7,5,2,Moderate
+HUTCHMED (CHINA) LIMITED,"Hong Kong, China",Water,C,D,5,3,2,Moderate
+HYPERTEC,Canada,Climate,B,C,7,5,2,Moderate
+Haitong Securities,Mainland China,Climate,C,D,5,3,2,Moderate
+Hakuhodo DY Holdings Inc.,Japan,Water,C,D,5,3,2,Moderate
+Halfords Group,United Kingdom,Climate,C,D,5,3,2,Moderate
+Hana Financial Group,Korea (The Republic of),Climate,A,B,9,7,2,Moderate
+Hangzhou Hikvision Digital Technology Co Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+"Hankook & Company Co., Ltd.",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+"Hanmi Pharmaceutical Co., Ltd.",Korea (The Republic of),Climate,B,C,7,5,2,Moderate
+"Hansol Chemical Co., Ltd.",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"Hansol Chemical Co., Ltd.",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+"Hanyu Group Joint-Stock Co.,Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+Hargreaves Lansdown,United Kingdom,Climate,C,D,5,3,2,Moderate
+Helvetia Holding AG,Switzerland,Climate,B,C,7,5,2,Moderate
+Henry Schein Inc.,United States of America,Water,C,D,5,3,2,Moderate
+Heraeus Precious Metals,Germany,Climate,B,C,7,5,2,Moderate
+Hertz Global Holdings,United States of America,Climate,B,C,7,5,2,Moderate
+Hexpol AB,Sweden,Climate,B,C,7,5,2,Moderate
+"Holaluz-Clidom, S.A.",Spain,Climate,B,C,7,5,2,Moderate
+"Host Hotels & Resorts, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Hudbay Minerals Inc.,Canada,Climate,C,D,5,3,2,Moderate
+Hudbay Minerals Inc.,Canada,Water,C,D,5,3,2,Moderate
+"Huizhou Speed Wireless Technology Co.,Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Huizhou Speed Wireless Technology Co.,Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Humax Co Ltd,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+Hydrogenone Capital Growth PLC,United Kingdom,Climate,C,D,5,3,2,Moderate
+IAC Inc.,United States of America,Climate,C,D,5,3,2,Moderate
+IAC Inc.,United States of America,Forests,C,D,5,3,2,Moderate
+IGO Ltd,Australia,Water,C,D,5,3,2,Moderate
+IMCD,Netherlands,Climate,B,C,7,5,2,Moderate
+INZI CONTROLS CO LTD,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+IOI Corporation Berhad,Malaysia,Water,B,C,7,5,2,Moderate
+Iljin Display Co Ltd,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+Impact Healthcare Reit PLC,United Kingdom,Climate,C,D,5,3,2,Moderate
+"Impress Holdings, Inc.",Japan,Climate,B,C,7,5,2,Moderate
+Industrias Peñoles,Mexico,Climate,B,C,7,5,2,Moderate
+Industrivärden,Sweden,Climate,C,D,5,3,2,Moderate
+Infinera Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Infotel,France,Climate,B,C,7,5,2,Moderate
+Ingram Micro Inc.,United States of America,Water,C,D,5,3,2,Moderate
+Integrated Micro-Electronics Inc,Philippines,Water,C,D,5,3,2,Moderate
+Investor AB,Sweden,Climate,C,D,5,3,2,Moderate
+Itera ASA,Norway,Climate,B,C,7,5,2,Moderate
+JBG SMITH Properties,United States of America,Climate,C,D,5,3,2,Moderate
+JOANN Inc.,United States of America,Climate,C,D,5,3,2,Moderate
+JOHN BEAN TECHNOLOGIES,United States of America,Climate,C,D,5,3,2,Moderate
+JOHN BEAN TECHNOLOGIES,United States of America,Water,C,D,5,3,2,Moderate
+Jacobs Solutions Inc.,United States of America,Climate,B,C,7,5,2,Moderate
+"Japan Aviation Electronics Industry, Limited",Japan,Climate,C,D,5,3,2,Moderate
+Jastrzebska Spolka Weglowa SA (JSW),Poland,Climate,C,D,5,3,2,Moderate
+"Jia Wei Lifestyle, Inc.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+Julius Bär Group LTD,Switzerland,Climate,B,C,7,5,2,Moderate
+KCE Electronics Public Company Limited,Thailand,Climate,B,C,7,5,2,Moderate
+KEYANG ELECTRIC MACHINERY CO,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+KING SLIDE WORKS CO LTD,"Taiwan, China",Water,C,D,5,3,2,Moderate
+KMD Brands,New Zealand,Climate,C,D,5,3,2,Moderate
+"KONFOONG MATERIALS INTERNATIONAL CO., LTD","Hong Kong, China",Climate,C,D,5,3,2,Moderate
+"KONFOONG MATERIALS INTERNATIONAL CO., LTD","Hong Kong, China",Water,C,D,5,3,2,Moderate
+"KWANGJIN SLP MEXICO, S.A DE C.V.",Mexico,Climate,C,D,5,3,2,Moderate
+Karsten Cosmetic Gifts Pty. Ltd.,Mainland China,Climate,C,D,5,3,2,Moderate
+KazMunayGas National Company JCS,Kazakhstan,Water,B,C,7,5,2,Moderate
+Keller,United Kingdom,Water,C,D,5,3,2,Moderate
+Kenda Rubber Industrial Co Ltd,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+Kenvue Inc.,United States of America,Forests,B,C,7,5,2,Moderate
+Keppel Ltd.,Singapore,Climate,C,D,5,3,2,Moderate
+Keurig Dr Pepper,United States of America,Climate,B,C,7,5,2,Moderate
+Keurig Dr Pepper,United States of America,Water,B,C,7,5,2,Moderate
+Kingspan Group PLC,Ireland,Forests,C,D,5,3,2,Moderate
+Kinik Company,"Taiwan, China",Water,B,C,7,5,2,Moderate
+Kinross Gold Corporation,Canada,Climate,C,D,5,3,2,Moderate
+"Kintetsu Group Holdings Co.,Ltd.",Japan,Climate,B,C,7,5,2,Moderate
+Kite Realty Group Trust,United States of America,Climate,C,D,5,3,2,Moderate
+Kite Realty Group Trust,United States of America,Water,C,D,5,3,2,Moderate
+Kldiscovery Inc.,United States of America,Water,C,D,5,3,2,Moderate
+Klöckner & Co SE,Germany,Climate,B,C,7,5,2,Moderate
+Knowles,United States of America,Climate,C,D,5,3,2,Moderate
+Koh Young Technology Inc,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+Kongsberg Automotive Holding ASA,Norway,Climate,C,D,5,3,2,Moderate
+Kongsberg Automotive Holding ASA,Norway,Water,C,D,5,3,2,Moderate
+Kosmos Energy Ltd.,United States of America,Climate,C,D,5,3,2,Moderate
+L3Harris Technologies INC,United States of America,Climate,B,C,7,5,2,Moderate
+L3Harris Technologies INC,United States of America,Water,B,C,7,5,2,Moderate
+LB Semicon Co Ltd,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+LG Chem Ltd,Korea (The Republic of),Water,B,C,7,5,2,Moderate
+LG Electronics,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+LIFE CORPORATION,Japan,Climate,C,D,5,3,2,Moderate
+LION ROCK GROUP,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
+LION ROCK GROUP,"Hong Kong, China",Forests,C,D,5,3,2,Moderate
+LIONTOWN RESOURCES,Australia,Climate,C,D,5,3,2,Moderate
+LIONTOWN RESOURCES,Australia,Water,C,D,5,3,2,Moderate
+LIVANOVA PLC,United Kingdom,Water,C,D,5,3,2,Moderate
+LONGWELL,Mainland China,Water,C,D,5,3,2,Moderate
+LPP S.A.,Poland,Climate,B,C,7,5,2,Moderate
+LPP S.A.,Poland,Water,C,D,5,3,2,Moderate
+LUG S.A.,Poland,Climate,C,D,5,3,2,Moderate
+LUG S.A.,Poland,Water,C,D,5,3,2,Moderate
+LX Hausys,Korea (The Republic of),Climate,B,C,7,5,2,Moderate
+Lam Soon,Thailand,Climate,C,D,5,3,2,Moderate
+Lam Soon,Thailand,Forests,C,D,5,3,2,Moderate
+Lam Soon,Thailand,Water,C,D,5,3,2,Moderate
+"Land Bank of Taiwan Co., Ltd.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+Landsvirkjun,Iceland,Climate,C,D,5,3,2,Moderate
+Laurentian Bank of Canada,Canada,Climate,C,D,5,3,2,Moderate
+Leader Electronics Inc.,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+Libbey Glass Inc.,United States of America,Climate,C,D,5,3,2,Moderate
+Liberty Latin America,United States of America,Climate,C,D,5,3,2,Moderate
+Linedata Services,France,Climate,C,D,5,3,2,Moderate
+Loblaw Companies Limited,Canada,Climate,B,C,7,5,2,Moderate
+Lockheed Martin Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Loctek Ergonomic Technology Corp.,Mainland China,Water,C,D,5,3,2,Moderate
+"Logoplaste Consultores Tecnicos, SA",Portugal,Climate,A,B,9,7,2,Moderate
+Loomis AB,United Kingdom,Climate,B,C,7,5,2,Moderate
+Lundin Mining Corporation,Canada,Climate,C,D,5,3,2,Moderate
+Luossavaara-Kiirunavaara AB,Sweden,Climate,C,D,5,3,2,Moderate
+"MAEDA KOSEN CO.,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+MARUBUN CORPORATION,Japan,Climate,C,D,5,3,2,Moderate
+MATERIALISE,Belgium,Climate,C,D,5,3,2,Moderate
+MATERIALISE,Belgium,Water,C,D,5,3,2,Moderate
+MEIWA CORPORATION,Japan,Climate,B,C,7,5,2,Moderate
+"MIN AIK TECHNOLOGY CO., LTD.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+MK ELECTRON,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+MK ELECTRON,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+MODIVCARE,United States of America,Climate,C,D,5,3,2,Moderate
+"MSA Safety, Inc.",United States of America,Climate,C,D,5,3,2,Moderate
+Mango,Spain,Climate,B,C,7,5,2,Moderate
+Marathon Petroleum,United States of America,Climate,C,D,5,3,2,Moderate
+"Marriott International, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Mars,United States of America,Climate,B,C,7,5,2,Moderate
+Mars,United States of America,Forests,B,C,7,5,2,Moderate
+Mars,United States of America,Water,B,C,7,5,2,Moderate
+McKesson Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Medmix,Switzerland,Climate,A,B,9,7,2,Moderate
+Meiji Holdings Co Ltd,Japan,Climate,A,B,9,7,2,Moderate
+Messer SE & Co. KGaA,Germany,Climate,B,C,7,5,2,Moderate
+Messer SE & Co. KGaA,Germany,Water,C,D,5,3,2,Moderate
+Methode,United States of America,Water,C,D,5,3,2,Moderate
+Metro AG,Germany,Climate,B,C,7,5,2,Moderate
+Metro AG,Germany,Forests,B,C,7,5,2,Moderate
+Metro AG,Germany,Water,B,C,7,5,2,Moderate
+Mewah International Inc,Singapore,Climate,C,D,5,3,2,Moderate
+Mewah International Inc,Singapore,Forests,C,D,5,3,2,Moderate
+Meyer Burger Technology AG,Switzerland,Climate,C,D,5,3,2,Moderate
+Meyer Burger Technology AG,Switzerland,Water,C,D,5,3,2,Moderate
+Middle East Glass,Egypt,Climate,C,D,5,3,2,Moderate
+Millicom International Cellular S.A.,Luxembourg,Water,C,D,5,3,2,Moderate
+"Mohawk Industries, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+MongoDB Inc.,United States of America,Climate,B,C,7,5,2,Moderate
+Moonpig Group plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Morgan Advanced Materials,United Kingdom,Water,C,D,5,3,2,Moderate
+"Moso Power Supply Technology Co.,Ltd",Mainland China,Climate,C,D,5,3,2,Moderate
+"Moso Power Supply Technology Co.,Ltd",Mainland China,Water,C,D,5,3,2,Moderate
+Muangthai Capital PCL,Thailand,Climate,C,D,5,3,2,Moderate
+Murray & Roberts Holdings Limited,South Africa,Climate,C,D,5,3,2,Moderate
+N.R. Spuntech Industries Ltd.,Israel,Water,C,D,5,3,2,Moderate
+NFI Group Inc.,Canada,Climate,C,D,5,3,2,Moderate
+"NINGBO YUNSHENG CO., LTD.",Mainland China,Climate,C,D,5,3,2,Moderate
+"NIPPON PARKING DEVELOPMENT Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+NIPPON SANSO HOLDINGS CORPORATION,Japan,Climate,A,B,9,7,2,Moderate
+NITTAN Corporation,Japan,Climate,C,D,5,3,2,Moderate
+NITTAN Corporation,Japan,Water,C,D,5,3,2,Moderate
+NKT Cables Group A/S,Denmark,Water,C,D,5,3,2,Moderate
+"NOMURA Co.,Ltd.",Japan,Climate,B,C,7,5,2,Moderate
+NP3 Fastigheter AB,Sweden,Climate,B,C,7,5,2,Moderate
+NVIDIA Corporation,United States of America,Water,B,C,7,5,2,Moderate
+NaaS Technology Inc.,Cayman Islands,Climate,A,B,9,7,2,Moderate
+NagaCorp Limited,"Hong Kong, China",Climate,C,D,5,3,2,Moderate
+"Nagatanienholdings Co.,Ltd.",Japan,Forests,C,D,5,3,2,Moderate
+"Nagatanienholdings Co.,Ltd.",Japan,Water,C,D,5,3,2,Moderate
+"Nanya New Material Technology Co.,Ltd",Mainland China,Water,C,D,5,3,2,Moderate
+Naspers,South Africa,Climate,C,D,5,3,2,Moderate
+Navitas Semiconductor Corporation,United States of America,Water,C,D,5,3,2,Moderate
+NeoGenomics Laboratories,United States of America,Climate,C,D,5,3,2,Moderate
+Neste Oyj,Finland,Forests,B,C,7,5,2,Moderate
+"New Balance Athletics, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+New Work SE,Germany,Climate,C,D,5,3,2,Moderate
+Nimir Industrial Chemicals Limited,Pakistan,Climate,B,C,7,5,2,Moderate
+Ninety One,United Kingdom,Climate,C,D,5,3,2,Moderate
+"Ningbo Fangzheng Automobile Mould Co.,Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+Nippon Accommodations Fund,Japan,Climate,C,D,5,3,2,Moderate
+Nissin Corporation,Japan,Climate,B,C,7,5,2,Moderate
+Nitta Gelatin Inc.,Japan,Climate,C,D,5,3,2,Moderate
+Nitta Gelatin Inc.,Japan,Forests,C,D,5,3,2,Moderate
+Nitta Gelatin Inc.,Japan,Water,C,D,5,3,2,Moderate
+"Nomura Real Estate Holdings, Inc.",Japan,Climate,A,B,9,7,2,Moderate
+Nordzucker,Germany,Water,B,C,7,5,2,Moderate
+Norma Group,Germany,Climate,B,C,7,5,2,Moderate
+Northrop Grumman Corp,United States of America,Climate,B,C,7,5,2,Moderate
+"Nuintek Co.,Ltd.",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+Nutrichem Company Limited,Mainland China,Climate,C,D,5,3,2,Moderate
+"ODK Solutions Company,Ltd.",Japan,Climate,B,C,7,5,2,Moderate
+"OKE Precision Cutting Tools Co., Ltd..",Mainland China,Climate,C,D,5,3,2,Moderate
+ORBIS AG,Germany,Climate,C,D,5,3,2,Moderate
+ORLEN S.A.,Poland,Climate,B,C,7,5,2,Moderate
+ORTHEX,Finland,Climate,C,D,5,3,2,Moderate
+"Odakyu Electric Railway Co., Ltd.",Japan,Forests,C,D,5,3,2,Moderate
+Omya International AG,Switzerland,Climate,C,D,5,3,2,Moderate
+Onto Innovation Inc. (Nanometrics + Rudolph),United States of America,Water,B,C,7,5,2,Moderate
+Optiva,Canada,Climate,B,C,7,5,2,Moderate
+Orano,France,Climate,C,D,5,3,2,Moderate
+Orient Securities,Mainland China,Climate,C,D,5,3,2,Moderate
+Oriola Oyj,Finland,Climate,C,D,5,3,2,Moderate
+Otsuka Corporation,Japan,Climate,A,B,9,7,2,Moderate
+Oxygen Development Dr Limited,Dominican Republic,Climate,C,D,5,3,2,Moderate
+PARK CAM SANAYI VE TICARET ANONIM SIRKETI,Türkiye,Climate,B,C,7,5,2,Moderate
+PGS ASA,Norway,Climate,C,D,5,3,2,Moderate
+PHARMANUTRA,Italy,Climate,B,C,7,5,2,Moderate
+POLYTRONICS,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+"PPG Industries, Inc.",United States of America,Climate,C,D,5,3,2,Moderate
+PT Bank Rakyat Indonesia (Persero) Tbk,Indonesia,Climate,C,D,5,3,2,Moderate
+PT Harum Energy Tbk,Indonesia,Climate,C,D,5,3,2,Moderate
+PT Harum Energy Tbk,Indonesia,Water,C,D,5,3,2,Moderate
+PT Integra Indocabinet Tbk,Indonesia,Forests,C,D,5,3,2,Moderate
+PT Integra Indocabinet Tbk,Indonesia,Water,C,D,5,3,2,Moderate
+PTT Exploration & Production Public Company Limited,Thailand,Climate,B,C,7,5,2,Moderate
+"Pacific Metals Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Pact Group Holdings,Australia,Climate,C,D,5,3,2,Moderate
+Palantir Technologies Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Parker Wellbore,United States of America,Climate,C,D,5,3,2,Moderate
+Parker-Hannifin Corporation,United States of America,Water,C,D,5,3,2,Moderate
+Parkland Corporation,Canada,Climate,C,D,5,3,2,Moderate
+PayPal Holdings Inc,United States of America,Climate,B,C,7,5,2,Moderate
+Perseus Mining Limited,Australia,Water,C,D,5,3,2,Moderate
+Petrofac Services Ltd,United Kingdom,Climate,B,C,7,5,2,Moderate
+Petronas Chemicals Group Berhad,Malaysia,Climate,C,D,5,3,2,Moderate
+Pinnacle Investment Management Group,Australia,Climate,C,D,5,3,2,Moderate
+Platinum Asset Management,Australia,Climate,C,D,5,3,2,Moderate
+"Plaza Holdings Co.,Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Polenergia SA,Poland,Climate,C,D,5,3,2,Moderate
+Posten Bring AS,Norway,Climate,C,D,5,3,2,Moderate
+PrairieSky Royalty Ltd,Canada,Water,B,C,7,5,2,Moderate
+Precision Castparts Corp,United States of America,Climate,C,D,5,3,2,Moderate
+Pregis Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Priner Serviços Industriais,Brazil,Climate,C,D,5,3,2,Moderate
+Priner Serviços Industriais,Brazil,Water,C,D,5,3,2,Moderate
+Prosus,Netherlands,Climate,C,D,5,3,2,Moderate
+"Prudential Financial, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Public Storage,United States of America,Climate,B,C,7,5,2,Moderate
+PureTech Health,United States of America,Climate,B,C,7,5,2,Moderate
+QIJING MACHINERY,Mainland China,Water,C,D,5,3,2,Moderate
+Qualitas Controladora S.A.B de C.V.,Mexico,Climate,C,D,5,3,2,Moderate
+Quanta Storage Inc.,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+Quanta Storage Inc.,"Taiwan, China",Water,C,D,5,3,2,Moderate
+Quantum Corporation,United States of America,Climate,C,D,5,3,2,Moderate
+RAM TECHNOLOGY CO LTD,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+RAMBUS,United States of America,Climate,B,C,7,5,2,Moderate
+"RHEON AUTOMATIC MACHINERY CO.,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+"RHYTHM CO.,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+"RIKEN VITAMIN CO.,LTD.",Japan,Water,B,C,7,5,2,Moderate
+Raahen Satama Oy,Finland,Climate,B,C,7,5,2,Moderate
+Rabobank Group,Netherlands,Climate,B,C,7,5,2,Moderate
+"Rakuten Group, Inc.",Japan,Climate,A,B,9,7,2,Moderate
+Raubex Group Limited,South Africa,Climate,C,D,5,3,2,Moderate
+Raubex Group Limited,South Africa,Water,C,D,5,3,2,Moderate
+Redefine Properties Ltd,South Africa,Climate,B,C,7,5,2,Moderate
+Redefine Properties Ltd,South Africa,Water,B,C,7,5,2,Moderate
+"Regeneron Pharmaceuticals, Inc.",United States of America,Climate,B,C,7,5,2,Moderate
+Regional S.A. de C.V.,Mexico,Climate,C,D,5,3,2,Moderate
+Rentokil Initial,United Kingdom,Climate,C,D,5,3,2,Moderate
+Ricardo Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Rio Tinto,United Kingdom,Climate,C,D,5,3,2,Moderate
+Robertet SA,France,Forests,C,D,5,3,2,Moderate
+"Robinsons Retail Holdings, Inc.",Philippines,Climate,C,D,5,3,2,Moderate
+"Robinsons Retail Holdings, Inc.",Philippines,Forests,C,D,5,3,2,Moderate
+"Robinsons Retail Holdings, Inc.",Philippines,Water,C,D,5,3,2,Moderate
+Rockwell Automation,United States of America,Water,C,D,5,3,2,Moderate
+Royal Unibrew,Denmark,Climate,B,C,7,5,2,Moderate
+Ryman Healthcare,New Zealand,Climate,C,D,5,3,2,Moderate
+S Group,Finland,Forests,C,D,5,3,2,Moderate
+SANDEN CORPORATION,Japan,Forests,C,D,5,3,2,Moderate
+SANOFI,France,Forests,C,D,5,3,2,Moderate
+SANSUY,Brazil,Climate,C,D,5,3,2,Moderate
+SANSUY,Brazil,Water,C,D,5,3,2,Moderate
+SAPPHIRE TEXTILE MILLS LIMITED,Pakistan,Climate,C,D,5,3,2,Moderate
+SAPPHIRE TEXTILE MILLS LIMITED,Pakistan,Water,C,D,5,3,2,Moderate
+SATS Ltd.,Singapore,Climate,C,D,5,3,2,Moderate
+"SAWAFUJI ELECTRIC CO.,LTD.",Japan,Water,C,D,5,3,2,Moderate
+SCSK Corporation,Japan,Climate,A,B,9,7,2,Moderate
+SEG Automotive Germany GmbH,Germany,Climate,C,D,5,3,2,Moderate
+SEG Automotive Germany GmbH,Germany,Water,C,D,5,3,2,Moderate
+SHANDONG GETTOP,Mainland China,Water,C,D,5,3,2,Moderate
+SHIBUYA CORPORATION,Japan,Climate,C,D,5,3,2,Moderate
+SIIX Corporation,Japan,Water,C,D,5,3,2,Moderate
+SILERGY,Mainland China,Climate,C,D,5,3,2,Moderate
+SILERGY,Mainland China,Water,C,D,5,3,2,Moderate
+SOFTWAREONE HOLDING AG,Switzerland,Water,C,D,5,3,2,Moderate
+"SOLiD, Inc.",Korea (The Republic of),Water,C,D,5,3,2,Moderate
+SPEED TECH CORP,"Taiwan, China",Climate,C,D,5,3,2,Moderate
+SQM Salar S.A.,Chile,Water,B,C,7,5,2,Moderate
+SSAB,Sweden,Climate,C,D,5,3,2,Moderate
+SSAB,Sweden,Water,C,D,5,3,2,Moderate
+STMicroelectronics International NV,Switzerland,Climate,A,B,9,7,2,Moderate
+SUBSEA 7 LIMITED,United Kingdom,Climate,C,D,5,3,2,Moderate
+SUNNY SIDE UP GROUP Inc.,Japan,Climate,B,C,7,5,2,Moderate
+SUNTAK CIRCUIT,Mainland China,Climate,C,D,5,3,2,Moderate
+SUPERIOR INDUSTRIES INTERNATIONAL,United States of America,Climate,B,C,7,5,2,Moderate
+SUPERMARKET INCOME REIT,United Kingdom,Climate,C,D,5,3,2,Moderate
+SUPERMARKET INCOME REIT,United Kingdom,Water,C,D,5,3,2,Moderate
+SYNOPEX.INC,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+Sambomotors Corp,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"Sanko Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Santos Brasil Participacoes SA,Brazil,Climate,B,C,7,5,2,Moderate
+Sateri,Mainland China,Climate,B,C,7,5,2,Moderate
+Scan Global Logistics,Denmark,Climate,A,B,9,7,2,Moderate
+Schneider,United States of America,Climate,C,D,5,3,2,Moderate
+Seabridge Gold,Canada,Water,C,D,5,3,2,Moderate
+Seika Corporation,Japan,Climate,B,C,7,5,2,Moderate
+Sensirion Holding AG,Switzerland,Climate,B,C,7,5,2,Moderate
+Seoul Semiconductor,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+Seoul Semiconductor,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+Serena Energia,Brazil,Climate,C,D,5,3,2,Moderate
+Serica Energy,United Kingdom,Climate,B,C,7,5,2,Moderate
+"Shandong Weifang Rainbow Chemical Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Shanghai Bilibili Technology Co., Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Shangri-La Asia,"Hong Kong, China",Water,B,C,7,5,2,Moderate
+"Shenzhen AV-Display Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Shenzhen Everwin Precision Technology Co.,Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Shenzhen Honor Electronic,Mainland China,Climate,C,D,5,3,2,Moderate
+"Shenzhen Skyworth Digital Technology Co., Ltd",Mainland China,Water,C,D,5,3,2,Moderate
+Sherwin-Williams Company,United States of America,Climate,B,C,7,5,2,Moderate
+Sho-Bond Holdings,Japan,Water,C,D,5,3,2,Moderate
+Sirio Pharma Co. Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+Sixt SE,Germany,Climate,C,D,5,3,2,Moderate
+Skandinaviska Enskilda Banken AB (SEB AB),Sweden,Climate,C,D,5,3,2,Moderate
+Skanska AB,Sweden,Climate,B,C,7,5,2,Moderate
+"Smithfield Foods, Inc.",United States of America,Water,C,D,5,3,2,Moderate
+Software GmbH,Germany,Climate,B,C,7,5,2,Moderate
+SolarEdge Technologies Inc,Israel,Climate,C,D,5,3,2,Moderate
+Solaria Energia y Medio Ambiente SA,Spain,Climate,B,C,7,5,2,Moderate
+Southern Gas Networks Plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Southwest Airlines Co.,United States of America,Climate,B,C,7,5,2,Moderate
+St. James Place,United Kingdom,Climate,B,C,7,5,2,Moderate
+Stryker Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+Ströer SE & Co. KGaA,Germany,Climate,C,D,5,3,2,Moderate
+Sugal,Portugal,Climate,C,D,5,3,2,Moderate
+Sumitomo Heavy Industries. Ltd.,Japan,Climate,A,B,9,7,2,Moderate
+Sun Art Retail Group Ltd,Mainland China,Climate,B,C,7,5,2,Moderate
+SunCoke Energy Inc,United States of America,Climate,C,D,5,3,2,Moderate
+Suncorp Group,Australia,Climate,B,C,7,5,2,Moderate
+"Suzhou Harmontronics Automation Technology Co., Ltd",Mainland China,Climate,C,D,5,3,2,Moderate
+"Suzhou Hengmingda Electronic Technology Co., Ltd.",Mainland China,Climate,B,C,7,5,2,Moderate
+Suzhou Mingzhi Technology Co. Ltd.,Mainland China,Climate,B,C,7,5,2,Moderate
+Suzhou Weixi Wire electrical appliances Co,Mainland China,Climate,B,C,7,5,2,Moderate
+Swire Pacific,"Hong Kong, China",Forests,C,D,5,3,2,Moderate
+Swisscom,Switzerland,Water,C,D,5,3,2,Moderate
+Sysco Corporation,United States of America,Forests,C,D,5,3,2,Moderate
+Sysco Corporation,United States of America,Water,C,D,5,3,2,Moderate
+Séché Environnement,France,Climate,B,C,7,5,2,Moderate
+"TAIYO HOLDINGS CO., LTD.",Japan,Climate,B,C,7,5,2,Moderate
+TAKARA & COMPANY LTD.,Japan,Climate,C,D,5,3,2,Moderate
+TAKARA & COMPANY LTD.,Japan,Water,C,D,5,3,2,Moderate
+"TAKEUCHI MFG.CO.,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+TAV HAVALİMANLARI HOLDİNG A.Ş.,Türkiye,Climate,C,D,5,3,2,Moderate
+"TCI Co., Ltd","Taiwan, China",Climate,B,C,7,5,2,Moderate
+TE Connectivity,United States of America,Climate,B,C,7,5,2,Moderate
+TEAM Co,Colombia,Water,B,C,7,5,2,Moderate
+TEKFEN HOLDİNG A.Ş.,Türkiye,Climate,B,C,7,5,2,Moderate
+TETRA PAK,Sweden,Climate,A,B,9,7,2,Moderate
+TIANJIN YIYI HYGIENE PR,Mainland China,Climate,C,D,5,3,2,Moderate
+TOD'S,Italy,Climate,C,D,5,3,2,Moderate
+"TOMOE ENGINEERING CO., LTD.",Japan,Climate,C,D,5,3,2,Moderate
+"TONAMI HOLDINGS CO.,LTD.",Japan,Climate,C,D,5,3,2,Moderate
+TRANSPORTES GABARDO,Brazil,Climate,C,D,5,3,2,Moderate
+TSRC Corp,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+TSRC Corp,"Taiwan, China",Water,B,C,7,5,2,Moderate
+"TaiSol Electronics Co., Ltd.","Taiwan, China",Climate,B,C,7,5,2,Moderate
+Taiho Kogyo Co Ltd,Japan,Climate,C,D,5,3,2,Moderate
+"Tainan Enterprises Co.,Ltd","Taiwan, China",Climate,C,D,5,3,2,Moderate
+"Tainan Enterprises Co.,Ltd","Taiwan, China",Water,C,D,5,3,2,Moderate
+Taiwan Mobile Co. Ltd.,"Taiwan, China",Climate,A,B,9,7,2,Moderate
+"Taiwan Semiconductor Co., Ltd.","Taiwan, China",Climate,C,D,5,3,2,Moderate
+TeamViewer SE,Germany,Climate,B,C,7,5,2,Moderate
+"Techshine Electronics Co.,Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Telia Company AB,Sweden,Water,C,D,5,3,2,Moderate
+Tennant Company,United States of America,Water,C,D,5,3,2,Moderate
+The AES Corporation,United States of America,Climate,B,C,7,5,2,Moderate
+The AES Corporation,United States of America,Water,B,C,7,5,2,Moderate
+The AZEK Co Inc,United States of America,Climate,B,C,7,5,2,Moderate
+The Coca-Cola Company,United States of America,Climate,B,C,7,5,2,Moderate
+The Go-Ahead Group Ltd,United Kingdom,Water,C,D,5,3,2,Moderate
+The J.M. Smucker Company,United States of America,Climate,B,C,7,5,2,Moderate
+The Spar Group Ltd,South Africa,Forests,B,C,7,5,2,Moderate
+Thrace Group,Greece,Water,C,D,5,3,2,Moderate
+"Tongling Jieya Biologic Technology Stock Co.,Ltd",Mainland China,Climate,B,C,7,5,2,Moderate
+"Transaction Co., Ltd.",Japan,Climate,C,D,5,3,2,Moderate
+Travel + Leisure Co.,United States of America,Climate,C,D,5,3,2,Moderate
+Travel + Leisure Co.,United States of America,Water,C,D,5,3,2,Moderate
+Trifast PLC,United Kingdom,Water,C,D,5,3,2,Moderate
+Trimble Inc.,United States of America,Climate,B,C,7,5,2,Moderate
+Triumph New Energy Company Limited,Mainland China,Water,C,D,5,3,2,Moderate
+Truly International Holding,Mainland China,Climate,C,D,5,3,2,Moderate
+Tullow Oil,United Kingdom,Climate,C,D,5,3,2,Moderate
+Tullow Oil,United Kingdom,Water,C,D,5,3,2,Moderate
+"Turvo International Co., Ltd.","Taiwan, China",Climate,B,C,7,5,2,Moderate
+TÜRKİYE KALKINMA VE YATIRIM BANKASI A.Ş.,Türkiye,Climate,B,C,7,5,2,Moderate
+UNICK Corporation,Korea (The Republic of),Climate,B,C,7,5,2,Moderate
+UNIVANCE CORPORATION,Japan,Climate,B,C,7,5,2,Moderate
+Uber Technologies Inc.,United States of America,Climate,B,C,7,5,2,Moderate
+Unilever plc,United Kingdom,Climate,B,C,7,5,2,Moderate
+Union Pacific Corporation,United States of America,Water,C,D,5,3,2,Moderate
+United Internet AG,Germany,Climate,C,D,5,3,2,Moderate
+Universal Music Group N.V.,United States of America,Climate,B,C,7,5,2,Moderate
+Usinas Siderúrgicas de Minas Gerais S.A. Usiminas,Brazil,Water,B,C,7,5,2,Moderate
+VF Corporation,United States of America,Forests,C,D,5,3,2,Moderate
+VF Corporation,United States of America,Water,C,D,5,3,2,Moderate
+VGP N.V.,Belgium,Climate,A,B,9,7,2,Moderate
+VINGROUP JSC,Viet Nam,Climate,C,D,5,3,2,Moderate
+VRG SA,Poland,Climate,C,D,5,3,2,Moderate
+VUSIONGROUP,France,Water,C,D,5,3,2,Moderate
+Vectura Group,United Kingdom,Water,C,D,5,3,2,Moderate
+"Veris Residential, Inc.",United States of America,Climate,C,D,5,3,2,Moderate
+"Veris Residential, Inc.",United States of America,Water,C,D,5,3,2,Moderate
+Vertiv Co,United States of America,Climate,C,D,5,3,2,Moderate
+Viavi Solutions Inc.,United States of America,Climate,B,C,7,5,2,Moderate
+Vibra Energia,Brazil,Climate,B,C,7,5,2,Moderate
+Virgin Money UK PLC,United Kingdom,Climate,C,D,5,3,2,Moderate
+W-SCOPE Corporation,Japan,Water,C,D,5,3,2,Moderate
+W.R. Grace & Co.,United States of America,Water,B,C,7,5,2,Moderate
+"WAKACHIKU CONSTRUCTION CO.,LTD.",Japan,Climate,B,C,7,5,2,Moderate
+WKT-Letsch Produktions- und Handelsgesellschaft mit beschränkter Haftung,Germany,Climate,B,C,7,5,2,Moderate
+WOOSHIN SYSTEMS CO LTD,Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+WOOSHIN SYSTEMS CO LTD,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+WORLD WIDE TECHNOLOGY HOLDING COMPANY,United States of America,Climate,A,B,9,7,2,Moderate
+Waberer's International Nyrt,Hungary,Climate,C,D,5,3,2,Moderate
+Wabtec Corp.,United States of America,Climate,B,C,7,5,2,Moderate
+Wafer Works Corporation,"Taiwan, China",Water,B,C,7,5,2,Moderate
+Wal Mart de Mexico,Mexico,Forests,C,D,5,3,2,Moderate
+Wallenius Wilhelmsen ASA,Sweden,Water,C,D,5,3,2,Moderate
+Wanxiang Qianchao Co Ltd,Mainland China,Climate,C,D,5,3,2,Moderate
+Warehouses De Pauw Comm. V.A.,Belgium,Water,C,D,5,3,2,Moderate
+"Weihai Honglin Electronic Co., Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+Well Shin Technology,"Taiwan, China",Climate,B,C,7,5,2,Moderate
+Wirtualna Polska Holding SA,Poland,Climate,C,D,5,3,2,Moderate
+WithSecure,Finland,Climate,C,D,5,3,2,Moderate
+"Woory Industrial Co., Ltd.",Korea (The Republic of),Climate,C,D,5,3,2,Moderate
+"Wuzhou Special Paper Group Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+"Wuzhou Special Paper Group Co., Ltd.",Mainland China,Forests,C,D,5,3,2,Moderate
+"Wuzhou Special Paper Group Co., Ltd.",Mainland China,Water,C,D,5,3,2,Moderate
+X5 Retail Group NV,Netherlands,Water,C,D,5,3,2,Moderate
+YIK,Korea (The Republic of),Water,C,D,5,3,2,Moderate
+YOUGOV PLC,United Kingdom,Climate,C,D,5,3,2,Moderate
+Yara International ASA,Norway,Climate,C,D,5,3,2,Moderate
+Young & Co's Brewery,United Kingdom,Climate,C,D,5,3,2,Moderate
+"Yunnan Energy New Material Co., Ltd.",Mainland China,Climate,C,D,5,3,2,Moderate
+ZHEJIANG BIYI ELECTRIC APPLIANCE,Mainland China,Water,C,D,5,3,2,Moderate
+ZHEJIANG PRULDE ELECTRIC APPLIANCE CO. LTD,Mainland China,Climate,B,C,7,5,2,Moderate
+ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.,Türkiye,Water,B,C,7,5,2,Moderate
+ZUIKO CORPORATION,Japan,Climate,C,D,5,3,2,Moderate
+Zaptec ASA,Norway,Climate,B,C,7,5,2,Moderate
+"Zavarovalnica Triglav, d.d.",Slovenia,Climate,C,D,5,3,2,Moderate
+"Zhongtian Broadband Technology Co., Ltd",Mainland China,Climate,C,D,5,3,2,Moderate
+"Zhongtian Energy Storage Technology Co., Ltd.",Mainland China,Climate,B,C,7,5,2,Moderate
+Zip Co Ltd,Australia,Climate,C,D,5,3,2,Moderate
+Zurich Insurance Group,Switzerland,Climate,B,C,7,5,2,Moderate
+istyle Inc.,Japan,Climate,C,D,5,3,2,Moderate
+"nCino, Inc.",United States of America,Climate,C,D,5,3,2,Moderate
+Össur hf.,Iceland,Water,C,D,5,3,2,Moderate
+A.P. Moller - Maersk,Denmark,Climate,A,A-,9,8,1,Minor
+AAC Technologies Holdings,"Hong Kong, China",Water,B-,C,6,5,1,Minor
+ACCIONA S.A.,Spain,Water,A,A-,9,8,1,Minor
+ACEN Corporation,Philippines,Climate,A-,B,8,7,1,Minor
+"ADLINK Technology, Inc.","Taiwan, China",Climate,B,B-,7,6,1,Minor
+AK Medical Holdings Limited,Cayman Islands,Water,C-,D,4,3,1,Minor
+AKFEN HOLDING ANONIM SIRKETI,Türkiye,Water,B-,C,6,5,1,Minor
+APACER,"Taiwan, China",Water,C-,D,4,3,1,Minor
+ASM International,Netherlands,Water,A,A-,9,8,1,Minor
+AXIAL RETAILING INC.,Japan,Climate,C-,D,4,3,1,Minor
+Acco Brands,United States of America,Climate,C,C-,5,4,1,Minor
+Alfresa Holdings Corporation,Japan,Water,C-,D,4,3,1,Minor
+Alstom,France,Climate,A,A-,9,8,1,Minor
+Alten,France,Climate,A-,B,8,7,1,Minor
+"Amgen, Inc.",United States of America,Climate,A-,B,8,7,1,Minor
+Arconic Corp,United States of America,Water,B-,C,6,5,1,Minor
+Argosy Research Inc.,"Taiwan, China",Water,B-,C,6,5,1,Minor
+Aumann Ag,Germany,Water,C-,D,4,3,1,Minor
+Aya Gold & Silver Inc.,Canada,Water,C-,D,4,3,1,Minor
+BENCHMARK ELECTRONICS INC,United States of America,Water,B-,C,6,5,1,Minor
+BEWI,Norway,Climate,B-,C,6,5,1,Minor
+BTS Group Holdings PCL,Thailand,Climate,A-,B,8,7,1,Minor
+"Banco Santander, S.A.",Spain,Climate,A,A-,9,8,1,Minor
+Bankinter,Spain,Climate,A-,B,8,7,1,Minor
+Barco NV,Belgium,Climate,A-,B,8,7,1,Minor
+Beijing Enterprises Water Group Ltd,Mainland China,Water,B,B-,7,6,1,Minor
+Billerud AB (publ),Sweden,Climate,A,A-,9,8,1,Minor
+Biotage AB,Sweden,Climate,D,D-,3,2,1,Minor
+BorgWarner Inc.,United States of America,Climate,A-,B,8,7,1,Minor
+Breitling AG,Switzerland,Climate,A-,B,8,7,1,Minor
+Brown-Forman Corporation,United States of America,Water,B-,C,6,5,1,Minor
+Bureau Veritas,France,Climate,A,A-,9,8,1,Minor
+Burlington Stores Inc,United States of America,Forests,C-,D,4,3,1,Minor
+Bytes Technology Group Plc,United Kingdom,Climate,B,B-,7,6,1,Minor
+"C&G HI-TECH CO.,LTD.",Korea (The Republic of),Water,C-,D,4,3,1,Minor
+CA Immobilien Anlagen AG,Austria,Water,C-,D,4,3,1,Minor
+CPI Property Group S.A.,Luxembourg,Climate,A,A-,9,8,1,Minor
+CRA INTERNATIONAL INC,United States of America,Climate,D,D-,3,2,1,Minor
+"Cadence Design Systems, Inc.",United States of America,Water,B,B-,7,6,1,Minor
+Caesars Entertainment,United States of America,Forests,C-,D,4,3,1,Minor
+Capita Plc,United Kingdom,Climate,A-,B,8,7,1,Minor
+Castellum,Sweden,Climate,A,A-,9,8,1,Minor
+Catering International & Services,France,Forests,C,C-,5,4,1,Minor
+Ceconomy AG,Germany,Climate,A-,B,8,7,1,Minor
+Cementos Pacasmayo S.A.A.,Peru,Water,B-,C,6,5,1,Minor
+Central Garden & Pet Company,United States of America,Forests,C-,D,4,3,1,Minor
+China Overseas Land & Investment,"Hong Kong, China",Water,B,B-,7,6,1,Minor
+China Resources Beer (Holdings) Company Limited,"Hong Kong, China",Water,B-,C,6,5,1,Minor
+Compagnie Financière Richemont SA,Switzerland,Water,B-,C,6,5,1,Minor
+Compass Gás & Energia,Brazil,Climate,A-,B,8,7,1,Minor
+Cooper Standard Automotive,United States of America,Climate,B-,C,6,5,1,Minor
+Create Sd Holdings Co Ltd,Japan,Water,C,C-,5,4,1,Minor
+DAISHINKU CORP.,Japan,Climate,B,B-,7,6,1,Minor
+DISCO Corporation,Japan,Water,A,A-,9,8,1,Minor
+DZS INC,United States of America,Water,C-,D,4,3,1,Minor
+Daiwa Securities Group Inc.,Japan,Climate,A,A-,9,8,1,Minor
+"Daming Electronics Co., Ltd.",Mainland China,Water,B-,C,6,5,1,Minor
+Darling Ingredients Inc,United States of America,Forests,C-,D,4,3,1,Minor
+Decathlon SA,France,Climate,A,A-,9,8,1,Minor
+Derwent London,United Kingdom,Climate,A,A-,9,8,1,Minor
+"Dongguan Chitwing Technology Co., Ltd.",Mainland China,Water,C-,D,4,3,1,Minor
+Dr. Martens,United Kingdom,Climate,B-,C,6,5,1,Minor
+Dubai Aerospace Enterprise,United Arab Emirates,Water,C-,D,4,3,1,Minor
+ELECTRIC CONNECTOR TECHNOLOGY,Mainland China,Climate,B-,C,6,5,1,Minor
+ELECTROLUX PROFESSIONAL AB,Sweden,Water,B-,C,6,5,1,Minor
+ESMT,"Taiwan, China",Climate,B,B-,7,6,1,Minor
+Edwards Lifesciences Corp,United States of America,Water,B-,C,6,5,1,Minor
+Electronic Arts Inc.,United States of America,Climate,B-,C,6,5,1,Minor
+Elementis plc,United Kingdom,Forests,C-,D,4,3,1,Minor
+Elisa Oyj,Finland,Climate,A,A-,9,8,1,Minor
+"Elitegroup Computer Systems Co., Ltd.","Taiwan, China",Water,B,B-,7,6,1,Minor
+Enbridge Inc.,Canada,Water,B-,C,6,5,1,Minor
+Essity,Sweden,Climate,A,A-,9,8,1,Minor
+Estee Lauder Companies Inc.,United States of America,Climate,A,A-,9,8,1,Minor
+Expeditors International of Washington,United States of America,Climate,B-,C,6,5,1,Minor
+FDM Group (Holdings) PLC,United Kingdom,Climate,B,B-,7,6,1,Minor
+FP Corporation,Japan,Climate,A,A-,9,8,1,Minor
+FRAS-LE,Brazil,Water,B-,C,6,5,1,Minor
+"Fabrinet Co., Ltd",Thailand,Climate,B-,C,6,5,1,Minor
+Fast Fitness Japan Incorporated,Japan,Water,C-,D,4,3,1,Minor
+FastPartner AB,Sweden,Water,B-,C,6,5,1,Minor
+Ferrovial,Spain,Water,A,A-,9,8,1,Minor
+Fine M-Tec,Korea (The Republic of),Water,C-,D,4,3,1,Minor
+First Solar Inc,United States of America,Water,A-,B,8,7,1,Minor
+"Fiserv, Inc.",United States of America,Climate,B-,C,6,5,1,Minor
+Fisher & Paykel Healthcare Corporation,New Zealand,Climate,B,B-,7,6,1,Minor
+Flowers Foods Inc,United States of America,Water,C,C-,5,4,1,Minor
+Foot Locker Inc,United States of America,Forests,C-,D,4,3,1,Minor
+"Furuya Metal Co.,Ltd.",Japan,Climate,D,D-,3,2,1,Minor
+GCC S.A.B. De C.V,Mexico,Climate,A-,B,8,7,1,Minor
+GENESIS ENERGY LIMITED,New Zealand,Water,B-,C,6,5,1,Minor
+General Mills Inc.,United States of America,Climate,A-,B,8,7,1,Minor
+Gentex Corp.,United States of America,Water,B-,C,6,5,1,Minor
+Gibson Energy Inc,Canada,Climate,A-,B,8,7,1,Minor
+Golar LNG Limited,United Kingdom,Water,C,C-,5,4,1,Minor
+Graphic Packaging International LLC,United States of America,Water,B-,C,6,5,1,Minor
+Greiner AG,Austria,Climate,A-,B,8,7,1,Minor
+Grupo Aeromexico SAB de CV,Mexico,Climate,B,B-,7,6,1,Minor
+"Grupo Bimbo, S.A.B. de C.V.",Mexico,Forests,A-,B,8,7,1,Minor
+Grupo Riachuelo/Guararapes,Brazil,Water,A-,B,8,7,1,Minor
+Gruppo Ferrovie dello Stato,Italy,Water,A-,B,8,7,1,Minor
+Guala Dispensing,Italy,Water,B-,C,6,5,1,Minor
+"H.U. Group Holdings, Inc.",Japan,Climate,A-,B,8,7,1,Minor
+HAESUNG DS CO LTD,Korea (The Republic of),Climate,B-,C,6,5,1,Minor
+HAMITABAT ELEKTRIK URETIM VE TICARET ANONIM SIRKETI,Türkiye,Water,B,B-,7,6,1,Minor
+HANDS CORPORATION LTD,Korea (The Republic of),Climate,B-,C,6,5,1,Minor
+"HANYANG ENG CO.,LTD.",Korea (The Republic of),Water,C-,D,4,3,1,Minor
+HOEGH AUTOLINERS,Norway,Climate,B,B-,7,6,1,Minor
+HSS Hire Group,United Kingdom,Climate,A-,B,8,7,1,Minor
+Hanesbrands Inc.,United States of America,Water,A-,B,8,7,1,Minor
+Hanwha Aerospace Co Ltd,Korea (The Republic of),Climate,A,A-,9,8,1,Minor
+Hanwha Corp.,Korea (The Republic of),Water,A,A-,9,8,1,Minor
+Harmonic Drive Systems Inc,Japan,Water,A,A-,9,8,1,Minor
+Hoshizaki Corporation,Japan,Water,D,D-,3,2,1,Minor
+Hub Group Inc,United States of America,Water,C-,D,4,3,1,Minor
+Huhtamäki Oyj,Finland,Climate,A-,B,8,7,1,Minor
+IAC Inc.,United States of America,Water,C-,D,4,3,1,Minor
+INFAC Corporation,Korea (The Republic of),Water,C,C-,5,4,1,Minor
+INGHAMS GROUP LTD,Australia,Water,C-,D,4,3,1,Minor
+ISDIN SA,Spain,Climate,A,A-,9,8,1,Minor
+Impala Platinum Holdings,South Africa,Water,A-,B,8,7,1,Minor
+InPost SA,Luxembourg,Climate,A,A-,9,8,1,Minor
+Infinera Corporation,United States of America,Water,B-,C,6,5,1,Minor
+Innolux Corporation,"Taiwan, China",Climate,A,A-,9,8,1,Minor
+Insight Global,United States of America,Climate,B-,C,6,5,1,Minor
+International Paper Company,United States of America,Forests,A-,B,8,7,1,Minor
+Italmobiliare,Italy,Climate,A-,B,8,7,1,Minor
+"JFE Holdings, Inc.",Japan,Climate,A-,B,8,7,1,Minor
+"JL MAG RARE EARTH Co., Ltd.",Mainland China,Forests,A-,B,8,7,1,Minor
+"JL MAG RARE EARTH Co., Ltd.",Mainland China,Water,A-,B,8,7,1,Minor
+Jabil Inc.,United States of America,Climate,A-,B,8,7,1,Minor
+Jabil Inc.,United States of America,Water,B,B-,7,6,1,Minor
+Johnson & Johnson,United States of America,Climate,A-,B,8,7,1,Minor
+KAKAO CORP,Korea (The Republic of),Climate,A,A-,9,8,1,Minor
+KLA,United States of America,Water,B-,C,6,5,1,Minor
+KOREA ELECTRIC TERMINAL CO,Korea (The Republic of),Climate,A-,B,8,7,1,Minor
+"Kagome Co., Ltd.",Japan,Climate,A,A-,9,8,1,Minor
+Kaneka Corporation,Japan,Water,B-,C,6,5,1,Minor
+"King Yuan ELECTRONICS CO., LTD.","Taiwan, China",Climate,B-,C,6,5,1,Minor
+Kingspan Group PLC,Ireland,Climate,A,A-,9,8,1,Minor
+Kirin Holdings Co Ltd,Japan,Climate,A,A-,9,8,1,Minor
+Kitron Group,Norway,Water,B-,C,6,5,1,Minor
+Korea District Heating Corp.,Korea (The Republic of),Climate,A-,B,8,7,1,Minor
+Korea East-West Power,Korea (The Republic of),Climate,A-,B,8,7,1,Minor
+Korea Midland Power,Korea (The Republic of),Climate,A-,B,8,7,1,Minor
+Korea Western Power,Korea (The Republic of),Water,A-,B,8,7,1,Minor
+Kyushu Electric Power Co Inc,Japan,Climate,A,A-,9,8,1,Minor
+LaSalle LOGIPORT REIT,Japan,Climate,A-,B,8,7,1,Minor
+Lasertec Corporation,Japan,Water,B,B-,7,6,1,Minor
+Lerøy Seafood Group,Norway,Climate,A-,B,8,7,1,Minor
+Lerøy Seafood Group,Norway,Water,B-,C,6,5,1,Minor
+Lever Style Inc.,Mainland China,Water,A-,B,8,7,1,Minor
+Li & Fung (Trading) Limited,"Hong Kong, China",Climate,B,B-,7,6,1,Minor
+"Lianhe Chemical Technology Co., Ltd.",Mainland China,Forests,B-,C,6,5,1,Minor
+"LivePerson, Inc.",United States of America,Water,C-,D,4,3,1,Minor
+"Lowe's Companies, Inc.",United States of America,Climate,A-,B,8,7,1,Minor
+M Dias Branco SA,Brazil,Climate,A,A-,9,8,1,Minor
+MYR GROUP,United States of America,Water,C-,D,4,3,1,Minor
+"Macy's, Inc.",United States of America,Climate,B,B-,7,6,1,Minor
+"Marriott International, Inc.",United States of America,Water,B-,C,6,5,1,Minor
+Maruha Nichiro Corp,Japan,Climate,A-,B,8,7,1,Minor
+Masco Corporation,United States of America,Forests,C-,D,4,3,1,Minor
+Megacable Holdings SAB de CV,Mexico,Water,C,C-,5,4,1,Minor
+Mersen SA,France,Water,B-,C,6,5,1,Minor
+Microchip Technology,United States of America,Water,B-,C,6,5,1,Minor
+"Milbon Co.,Ltd.",Japan,Water,B-,C,6,5,1,Minor
+"Mitsubishi Kakoki Kaisha, Ltd.",Japan,Water,B,B-,7,6,1,Minor
+Mobile Telecommunications Co (Zain),Kuwait,Water,B,B-,7,6,1,Minor
+Mondi PLC,United Kingdom,Climate,A,A-,9,8,1,Minor
+Morgan Sindall Group plc,United Kingdom,Climate,A,A-,9,8,1,Minor
+Motus Holdings,South Africa,Water,B-,C,6,5,1,Minor
+MultiChoice Group Limited,South Africa,Water,C-,D,4,3,1,Minor
+N.R. Spuntech Industries Ltd.,Israel,Forests,C-,D,4,3,1,Minor
+"NIPPON SEIKI CO., LTD.",Japan,Water,B-,C,6,5,1,Minor
+NSK Ltd.,Japan,Water,A,A-,9,8,1,Minor
+National Grid PLC,United Kingdom,Climate,A,A-,9,8,1,Minor
+Netgear,United States of America,Climate,B,B-,7,6,1,Minor
+"Nine Energy Service, Inc.",United States of America,Water,C-,D,4,3,1,Minor
+Nissin Corporation,Japan,Water,C,C-,5,4,1,Minor
+Novo Nordisk A/S,Denmark,Climate,A-,B,8,7,1,Minor
+O'Reilly Automotive,United States of America,Climate,B-,C,6,5,1,Minor
+"O-I Glass, Inc.",United States of America,Water,B,B-,7,6,1,Minor
+OBERBANK AG,Austria,Climate,B-,C,6,5,1,Minor
+OCP Group,Morocco,Climate,A-,B,8,7,1,Minor
+OMV AG,Austria,Water,B,B-,7,6,1,Minor
+OTP Bank Nyrt.,Hungary,Climate,B-,C,6,5,1,Minor
+Olympus Corporation,Japan,Climate,A,A-,9,8,1,Minor
+Omega Healthcare Investors Inc,United States of America,Water,C-,D,4,3,1,Minor
+Otis Worldwide Corp,United States of America,Climate,A-,B,8,7,1,Minor
+POSCO,Korea (The Republic of),Water,A-,B,8,7,1,Minor
+PT Asia Pacific Rayon,Indonesia,Water,B,B-,7,6,1,Minor
+PT Merdeka Copper Gold Tbk,Indonesia,Climate,B,B-,7,6,1,Minor
+PT. INTI INDOSAWIT SUBUR,Indonesia,Forests,B,B-,7,6,1,Minor
+PUMA SE,Germany,Forests,A-,B,8,7,1,Minor
+PZ CUSSONS PLC,United Kingdom,Water,B-,C,6,5,1,Minor
+Pagegroup,United Kingdom,Climate,A-,B,8,7,1,Minor
+"People, Dreams & Technologies Group Co., Ltd.",Japan,Climate,B-,C,6,5,1,Minor
+Pepkor Holdings Ltd,South Africa,Climate,B-,C,6,5,1,Minor
+Permata Group,Indonesia,Climate,B,B-,7,6,1,Minor
+Petrofac Services Ltd,United Kingdom,Water,B-,C,6,5,1,Minor
+Pharos Energy plc,United Kingdom,Water,B,B-,7,6,1,Minor
+Phoenix Group Holdings,United Kingdom,Climate,A-,B,8,7,1,Minor
+Playtech,United Kingdom,Climate,A-,B,8,7,1,Minor
+President Chain Store Corp,"Taiwan, China",Climate,A-,B,8,7,1,Minor
+"Pulmuone Co., Ltd.",Korea (The Republic of),Water,A,A-,9,8,1,Minor
+QUALITY TECHNOLOGY SERVICES,United States of America,Water,B-,C,6,5,1,Minor
+QUECTEL WIRELESS SOLUTIONS,Mainland China,Water,B-,C,6,5,1,Minor
+"Qingdao Gaoce Technology Co., Ltd.",Mainland China,Climate,D,D-,3,2,1,Minor
+"RHYTHM CO.,LTD.",Japan,Water,C,C-,5,4,1,Minor
+RWE AG,Germany,Climate,A-,B,8,7,1,Minor
+Rail Cargo Group,Austria,Water,B-,C,6,5,1,Minor
+Raizen S.A.,Brazil,Climate,A-,B,8,7,1,Minor
+Ramboll Group A/S,Denmark,Climate,A,A-,9,8,1,Minor
+Randon S.A. Implementos e Participações,Brazil,Water,B-,C,6,5,1,Minor
+Recipharm Ab,Sweden,Climate,A-,B,8,7,1,Minor
+"Regeneron Pharmaceuticals, Inc.",United States of America,Water,B-,C,6,5,1,Minor
+Reunert,South Africa,Water,B-,C,6,5,1,Minor
+Rheinmetall AG,Germany,Climate,B-,C,6,5,1,Minor
+RingCentral Inc,United States of America,Water,C-,D,4,3,1,Minor
+"S-Pool,Inc.",Japan,Climate,A-,B,8,7,1,Minor
+"S.C. Johnson & Son, Inc.",United States of America,Water,B,B-,7,6,1,Minor
+"S.C. Johnson & Son, Inc.",United States of America,Forests,B-,C,6,5,1,Minor
+"SHENZHEN LAIBAO HI-TECH CO.,LTD",Mainland China,Water,B-,C,6,5,1,Minor
+"SIJ - Slovenska industrija jekla, d.d.",Slovenia,Water,B-,C,6,5,1,Minor
+"SINANEN HOLDINGS CO., LTD.",Japan,Water,C,C-,5,4,1,Minor
+SPEED TECH CORP,"Taiwan, China",Water,C-,D,4,3,1,Minor
+SQM Salar S.A.,Chile,Climate,B-,C,6,5,1,Minor
+STMicroelectronics International NV,Switzerland,Water,A-,B,8,7,1,Minor
+SUPERIOR INDUSTRIES INTERNATIONAL,United States of America,Water,B-,C,6,5,1,Minor
+Salmar ASA,Norway,Climate,A-,B,8,7,1,Minor
+Samruk-Energy JSC,Kazakhstan,Water,C-,D,4,3,1,Minor
+Sandoz Group AG,Switzerland,Climate,B-,C,6,5,1,Minor
+Sandoz Group AG,Switzerland,Water,B-,C,6,5,1,Minor
+"Sansan,Inc.",Japan,Climate,B-,C,6,5,1,Minor
+Seiko Epson Corporation,Japan,Climate,A,A-,9,8,1,Minor
+Shaftesbury Capital PLC,United Kingdom,Water,B-,C,6,5,1,Minor
+"Shanghai Bilibili Technology Co., Ltd.",Mainland China,Climate,C-,D,4,3,1,Minor
+"Shenzhen Everwin Precision Technology Co.,Ltd.",Mainland China,Climate,B-,C,6,5,1,Minor
+"Shenzhen Skyworth Digital Technology Co., Ltd",Mainland China,Forests,C,C-,5,4,1,Minor
+"Shindengen Electric Manufacturing Co., Ltd.",Japan,Water,B-,C,6,5,1,Minor
+Shoprite Holdings Ltd,South Africa,Water,A-,B,8,7,1,Minor
+Siam Cement,Thailand,Water,A-,B,8,7,1,Minor
+"Simmtech Co., Ltd.",Korea (The Republic of),Water,B-,C,6,5,1,Minor
+"Simmtech Co., Ltd.",Korea (The Republic of),Climate,C,C-,5,4,1,Minor
+"Skyworks Solutions, Inc.",United States of America,Water,B-,C,6,5,1,Minor
+Sogefi SpA,Italy,Climate,A-,B,8,7,1,Minor
+Sogefi SpA,Italy,Water,B-,C,6,5,1,Minor
+Steel Dynamics Inc.,United States of America,Climate,B-,C,6,5,1,Minor
+Steelcase,United States of America,Water,B-,C,6,5,1,Minor
+"Sumitomo Chemical Co., Ltd.",Japan,Climate,A-,B,8,7,1,Minor
+Sun International Ltd,South Africa,Water,B-,C,6,5,1,Minor
+Superdry,United Kingdom,Climate,A-,B,8,7,1,Minor
+Symrise AG,Germany,Climate,A,A-,9,8,1,Minor
+"T. Hasegawa Co., Ltd.",Japan,Water,B,B-,7,6,1,Minor
+"TCL Zhonghuan Renewable Energy Technology Co., Ltd.",Mainland China,Water,A-,B,8,7,1,Minor
+TDK Corporation,Japan,Climate,A,A-,9,8,1,Minor
+TEKNOSA İÇ VE DIŞ TİCARET A.Ş.,Türkiye,Climate,A,A-,9,8,1,Minor
+"TESS Holdings Co.,Ltd.",Japan,Climate,B,B-,7,6,1,Minor
+"TESS Holdings Co.,Ltd.",Japan,Water,C-,D,4,3,1,Minor
+"TOKYO BASE Co.,Ltd.",Japan,Water,C,C-,5,4,1,Minor
+TOYOTA CAETANO,Portugal,Climate,B,B-,7,6,1,Minor
+"TS Tech Co.,Ltd.",Japan,Climate,A-,B,8,7,1,Minor
+TWIN RIVERS TECHNOLOGIES US INC,United States of America,Water,B-,C,6,5,1,Minor
+Telenet Group Holding NV,Belgium,Climate,A-,B,8,7,1,Minor
+Thai Beverage PCL,Thailand,Water,A,A-,9,8,1,Minor
+The Dow Chemical Company,United States of America,Forests,A,A-,9,8,1,Minor
+"The Nisshin OilliO Group,Ltd.",Japan,Climate,A,A-,9,8,1,Minor
+Thermo Fisher Scientific Inc.,United States of America,Climate,A-,B,8,7,1,Minor
+"Toagosei Co., Ltd.",Japan,Water,B,B-,7,6,1,Minor
+"Tokai Carbon Co., Ltd.",Japan,Water,B-,C,6,5,1,Minor
+Tong Ren Tang Technologies Co Ltd,Mainland China,Water,B-,C,6,5,1,Minor
+Toshiba Corporation,Japan,Water,A,A-,9,8,1,Minor
+Trafigura PTE,Switzerland,Climate,A-,B,8,7,1,Minor
+Travis Perkins,United Kingdom,Forests,B-,C,6,5,1,Minor
+Triumph New Energy Company Limited,Mainland China,Climate,D,D-,3,2,1,Minor
+"Uni-Trend Technology (China) Co., Ltd.",Mainland China,Water,C-,D,4,3,1,Minor
+"Uni-Trend Technology (China) Co., Ltd.",Mainland China,Climate,D,D-,3,2,1,Minor
+Unipres Corporation,Japan,Water,B-,C,6,5,1,Minor
+United Utilities,United Kingdom,Climate,A,A-,9,8,1,Minor
+Universal Display Corporation,United States of America,Water,C,C-,5,4,1,Minor
+Universal Robina Corporation,Philippines,Climate,B-,C,6,5,1,Minor
+"VAMOS LOCACAO DE CAMINHOES, MAQUINAS E EQUIPAMENTOS S.A.",Brazil,Climate,A-,B,8,7,1,Minor
+"VAMOS LOCACAO DE CAMINHOES, MAQUINAS E EQUIPAMENTOS S.A.",Brazil,Water,B-,C,6,5,1,Minor
+VF Corporation,United States of America,Climate,A-,B,8,7,1,Minor
+Valmet,Finland,Climate,A,A-,9,8,1,Minor
+Volution Group,United Kingdom,Climate,B-,C,6,5,1,Minor
+W-SCOPE Corporation,Japan,Climate,C-,D,4,3,1,Minor
+Wereldhave,Netherlands,Climate,A-,B,8,7,1,Minor
+Williams-Sonoma Inc,United States of America,Climate,B-,C,6,5,1,Minor
+Winnebago Industries,United States of America,Climate,B,B-,7,6,1,Minor
+Woolworths Holdings Ltd,South Africa,Climate,A-,B,8,7,1,Minor
+X5 Retail Group NV,Netherlands,Forests,C-,D,4,3,1,Minor
+"XIAMEN YANKON ENERGETIC LIGHTING CO.,LTD.",Mainland China,Climate,B,B-,7,6,1,Minor
+Xiamen Tungsten Co Ltd,Mainland China,Water,B-,C,6,5,1,Minor
+Yakult Honsha Co Ltd.,Japan,Climate,A-,B,8,7,1,Minor
+Yamaha Corporation,Japan,Forests,A-,B,8,7,1,Minor
+"Yamaha Motor Co., Ltd.",Japan,Water,B,B-,7,6,1,Minor
+ZHEJIANG WANFENG AUTO WHEEL CO LTD,Mainland China,Climate,B,B-,7,6,1,Minor
+ZJLD Group Inc,Mainland China,Climate,A-,B,8,7,1,Minor
+onsemi,United States of America,Water,C,C-,5,4,1,Minor
+ÇELEBİ HAVA SERVİSİ A.Ş.,Türkiye,Climate,B-,C,6,5,1,Minor

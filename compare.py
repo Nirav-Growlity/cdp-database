@@ -317,10 +317,10 @@ def compare(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame,
 
     unmatched24 = df24[df24.apply(
         lambda r: (r["normalized_company_name"], r["theme"]) not in matched_keys, axis=1
-    )][["company_name", "normalized_company_name", "country", "theme", "score", "score_numeric"]].copy()
+    )][["company_name", "country", "theme", "score", "score_numeric"]].copy()
     unmatched25 = df25[df25.apply(
         lambda r: (r["normalized_company_name"], r["theme"]) not in matched_keys, axis=1
-    )][["company_name", "normalized_company_name", "country", "theme", "score", "score_numeric"]].copy()
+    )][["company_name", "country", "theme", "score", "score_numeric"]].copy()
 
     # Country: prefer 2025, fallback 2024
     merged["country"] = merged["country_2025"].where(
@@ -354,7 +354,7 @@ def compare(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame,
 
     # Final column order
     out_cols = [
-        "company_name", "normalized_company_name", "country", "theme",
+        "company_name", "country", "theme",
         "2024_score", "2025_score",
         "2024_score_numeric", "2025_score_numeric",
         "score_drop_levels", "downgrade_severity",
@@ -368,7 +368,7 @@ def compare(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame,
         .sort_values(["_country_len", "score_drop_levels"], ascending=[False, False])
         .drop(columns=["_country_len"])
         .drop_duplicates(
-            subset=["normalized_company_name", "theme", "2024_score", "2025_score"],
+            subset=["company_name", "theme", "2024_score", "2025_score"],
             keep="first",
         )
     )
@@ -401,7 +401,7 @@ def build_summary(
 ) -> list[tuple[str, dict]]:
 
     total_compared   = merged["normalized_company_name"].nunique()
-    total_downgraded = downgraded["normalized_company_name"].nunique()
+    total_downgraded = downgraded["company_name"].nunique()
 
     overview = {
         "Run timestamp":                    datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -519,6 +519,42 @@ def main() -> None:
         _auto_width(ws4)
     else:
         ws4["A1"] = "All 2025 companies were matched."
+
+    # Sheet 5 - Equal Scores (companies with identical 2024 and 2025 scores)
+    ws5 = wb.create_sheet("Equal Scores")
+    try:
+        eq = merged[merged["score_numeric_2025"] == merged["score_numeric_2024"]].copy()
+        if not eq.empty:
+            eq_out = eq.rename(columns={
+                "score_2024": "2024_score", "score_2025": "2025_score",
+                "score_numeric_2024": "2024_score_numeric", "score_numeric_2025": "2025_score_numeric",
+            })[["company_name", "country", "theme", "2024_score", "2025_score", "2024_score_numeric", "2025_score_numeric"]]
+            _write_unmatched_sheet(ws5, eq_out.head(5000), _H_FILL)
+            _auto_width(ws5)
+        else:
+            ws5["A1"] = "No equal-score company-themes found."
+    except Exception:
+        ws5["A1"] = "No equal-score company-themes found."
+
+    # Sheet 6 - Minus Scores Comparison (companies with a '-' grade like A-, B-, C-, D- in either year)
+    ws6 = wb.create_sheet("Minus Scores Comparison")
+    try:
+        # Match any score that ends with a minus (e.g. 'A-', 'B-', 'C-', 'D-')
+        s4 = merged["score_2024"].fillna("").astype(str)
+        s5 = merged["score_2025"].fillna("").astype(str)
+        minus_mask = s4.str.endswith("-") | s5.str.endswith("-")
+        minus = merged[minus_mask].copy()
+        if not minus.empty:
+            minus_out = minus.rename(columns={
+                "score_2024": "2024_score", "score_2025": "2025_score",
+                "score_numeric_2024": "2024_score_numeric", "score_numeric_2025": "2025_score_numeric",
+            })[["company_name", "country", "theme", "2024_score", "2025_score", "2024_score_numeric", "2025_score_numeric"]]
+            _write_unmatched_sheet(ws6, minus_out.head(5000), _WARN_F)
+            _auto_width(ws6)
+        else:
+            ws6["A1"] = "No minus-score company-themes found."
+    except Exception:
+        ws6["A1"] = "No minus-score company-themes found."
 
     wb.save(OUT_XLSX_TMP)
     # Atomically replace the target (handles case where target is open in Excel)
