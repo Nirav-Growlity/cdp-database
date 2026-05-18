@@ -31,6 +31,12 @@ SCORE_NUMERIC = {"A": 9, "A-": 8, "B": 7, "B-": 6,
                  "C": 5, "C-": 4, "D": 3, "D-": 2, "F": 1}
 VALID_SCORES  = set(SCORE_NUMERIC.keys())
 
+NON_DISCLOSURE_RE = re.compile(
+    r"did\s*not\s*disclose|not\s*disclosed|non\s*disclosure|"
+    r"undisclosed|not\s*available|no\s*response|not\s*reported",
+    re.IGNORECASE,
+)
+
 # Themes to melt: raw column -> display theme label
 THEME_COLS = {
     "climate_score": "Climate",
@@ -65,6 +71,21 @@ def _is_url(value: str) -> bool:
 
 def _is_valid_score(value: str) -> bool:
     return value in VALID_SCORES
+
+
+def _is_valid_company_name(value: str) -> bool:
+    if not value:
+        return False
+    name = _clean_str(value)
+    if not name:
+        return False
+    if NON_DISCLOSURE_RE.search(name):
+        return False
+    # Reject placeholders that are effectively IDs/noise (e.g. "51533").
+    if re.fullmatch(r"[\W_\d]+", name):
+        return False
+    # Require at least one letter in any language.
+    return any(ch.isalpha() for ch in name)
 
 
 def _load_raw(path: Path, year: int) -> pd.DataFrame:
@@ -108,6 +129,16 @@ def _load_raw(path: Path, year: int) -> pd.DataFrame:
     if "country" not in df.columns:
         df["country"] = ""
 
+    # Apply non-disclosure guard before dropping any raw text columns.
+    for base_col, score_col in (("climate", "climate_score"),
+                                ("water", "water_score"),
+                                ("forests", "forests_score")):
+        if base_col in df.columns and score_col in df.columns:
+            text_series = df[base_col].fillna("").astype(str)
+            non_disclosure_mask = text_series.str.contains(NON_DISCLOSURE_RE)
+            if non_disclosure_mask.any():
+                df.loc[non_disclosure_mask, score_col] = ""
+
     # ── 3. Drop columns we don't need ─────────────────────────────────
     # Drop raw SVG URL columns (climate / water / forests without _score suffix)
     drop_cols = []
@@ -137,6 +168,23 @@ def _load_raw(path: Path, year: int) -> pd.DataFrame:
             .str.replace(r"\s+", " ", regex=True)
             .replace("nan", "")
         )
+
+    # Non-disclosure labels in raw text columns must not become score "D".
+    # If the descriptive column says non-disclosure, blank the parsed score.
+    for base_col, score_col in (("climate", "climate_score"),
+                                ("water", "water_score"),
+                                ("forests", "forests_score")):
+        if base_col in df.columns and score_col in df.columns:
+            non_disclosure_mask = df[base_col].fillna("").astype(str).str.contains(NON_DISCLOSURE_RE)
+            df.loc[non_disclosure_mask, score_col] = ""
+
+    # Remove invalid company names early so they do not flow into category analysis.
+    if "company_name" in df.columns:
+        before = len(df)
+        df = df[df["company_name"].apply(_is_valid_company_name)].copy()
+        removed = before - len(df)
+        if removed:
+            print(f"  Removed {removed} rows with invalid company names")
 
     df["reporting_year"] = year
     return df

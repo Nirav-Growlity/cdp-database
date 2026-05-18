@@ -556,7 +556,17 @@ def main() -> None:
     except Exception:
         ws6["A1"] = "No minus-score company-themes found."
 
-    wb.save(OUT_XLSX_TMP)
+    try:
+        wb.save(OUT_XLSX_TMP)
+    except PermissionError:
+        print(f"  NOTE: Could not write {OUT_XLSX_TMP.name} (file may be open).")
+        print("        CSV output has still been generated.")
+        print("        Close the file and run compare.py again to export Excel.")
+        OUT_XLSX_TMP.parent.mkdir(parents=True, exist_ok=True)
+        # Continue without failing the full analysis run.
+        print(f"CSV remains available at: {OUT_CSV}")
+        print("Done.")
+        return
     # Atomically replace the target (handles case where target is open in Excel)
     saved_path = OUT_XLSX_TMP
     try:

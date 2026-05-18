@@ -60,6 +60,12 @@ _SCORE_URL_RE = re.compile(
     re.IGNORECASE,
 )
 
+_NON_DISCLOSURE_RE = re.compile(
+    r"did\s*not\s*disclose|not\s*disclosed|non\s*disclosure|"
+    r"undisclosed|not\s*available|no\s*response|not\s*reported",
+    re.IGNORECASE,
+)
+
 _RETRY_DEC = retry(
     reraise=True,
     stop=stop_after_attempt(MAX_RETRIES),
@@ -109,6 +115,10 @@ def _parse_score(value: str) -> str:
         return ""
     value = str(value).strip()
 
+    # Non-disclosure text is not a scored grade.
+    if _NON_DISCLOSURE_RE.search(value):
+        return ""
+
     # Normalize common filename variants: convert '-minus-' to a double-hyphen
     # so it becomes 'Climate-B--Icon' which the regex will interpret as 'B-'
     value = re.sub(r'(?i)-minus-', '--', value)
@@ -133,13 +143,12 @@ def _parse_score(value: str) -> str:
         letter = m2.group(1).upper()
         return letter + ("-" if m2.group(2) else "")
 
-    # 3) Looser search: find a letter followed (optionally) by space + hyphen
-    m3 = re.search(r"([A-F])\s*[-\u2010-\u2015\u2212]?", value, re.IGNORECASE)
+    # 3) Looser search: find standalone letter tokens only (e.g. "Score: B-")
+    # Avoid matching the "D" in words like "Did".
+    m3 = re.search(r"\b([A-F])\s*([-\u2010-\u2015\u2212])?\b", value, re.IGNORECASE)
     if m3:
         letter = m3.group(1).upper()
-        # If original text contains a hyphen-like char after the letter, include it
-        post = value[m3.end()-1:m3.end()+1]
-        if re.search(r"[-\u2010-\u2015\u2212]", post):
+        if m3.group(2):
             return letter + "-"
         return letter
 
